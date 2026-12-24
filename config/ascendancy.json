@@ -280,11 +280,32 @@
         ]
     },
     {
-        "name": "Unknown",
+        "name": "Illicit Arsenal",
         "prereqs": [
             "Ordnance Corps"
         ],
-        "level": 3
+        "level": 3,
+        "bonusDesc": "Increases Raiding by 3%, and Unlocks 'Illicit Arsenal' Planet Structure",
+        "cooldown": "8 hours",
+        "desc": "Manufacture and distribute restricted and illegal weapon systems outside sanctioned Legion channels.",
+        "cost": {
+            "influence": "7,600",
+            "studies": "1,000",
+            "greens": "9",
+            "corruption": "4"
+        },
+        "phases": "410",
+        "playerEffects": [
+            {
+                "type": "Increase Raiding",
+                "value": "3%"
+            },
+            {
+                "type": "Unlock Structure",
+                "structure": "Illicit Arsenal"
+            }
+        ],
+        "img": "bg/war3.jpg"
     },
     {
         "name": "Extraction Guild",
@@ -351,7 +372,8 @@
                 "type": "Increase Research",
                 "value": "3%"
             }
-        ]
+        ],
+        "quote": "Failure is rarely individual. It is systemic."
     },
     {
         "name": "Interspecies Relations Office",
@@ -375,7 +397,8 @@
                 "type": "Increase Influence",
                 "value": "4%"
             }
-        ]
+        ],
+        "quote": "Conflict begins where assumptions go unexamined."
     },
     {
         "name": "Reclamation Sector",
@@ -409,7 +432,7 @@
         "prereqs": [
             "Cybernetic Synchrony"
         ],
-        "level": 3,
+        "level": 4,
         "cost": {
             "influence": "8,800",
             "genes": "16",
@@ -425,6 +448,29 @@
             {
                 "type": "Increase CTL Slots",
                 "value": "1"
+            }
+        ]
+    },
+    {
+        "name": "Imperium Doctrine",
+        "prereqs": [
+            "Interspecies Relations Office"
+        ],
+        "level": 4,
+        "cost": {
+            "influence": "9,800",
+            "studies": "1,100",
+            "aeon": "2"
+        },
+        "cooldown": "12 hours",
+        "phases": "460",
+        "bonusDesc": "Unlocks 'Imperium Guildhall' planet structure",
+        "desc": "Codify the complex and governing rules that guide Legion dominance across contested systems.",
+        "img": "bg/imperium1.jpg",
+        "playerEffects": [
+            {
+                "type": "Unlock Structure",
+                "structure": "Imperium Guildhall"
             }
         ]
     }

@@ -1,6 +1,7 @@
 [
     {
         "name": "Velamen Tinker",
+        "seasonal": "Chuhn",
         "cost": {
             "energy": "2,200",
             "genes": "11",
@@ -31,6 +32,7 @@
     },
     {
         "name": "Chuhn Zenith Exchange",
+        "seasonal": "Chuhn",
         "cost": {
             "energy": "5,500",
             "neutronium": "2,100",
@@ -62,6 +64,7 @@
     },
     {
         "name": "Cursed Bazaar",
+        "seasonal": "Cursed Bargains",
         "cost": {
             "energy": "6,660",
             "ctp": "2,666",
@@ -81,6 +84,53 @@
                     "count": "13"
                 }
             ]
+        }
+    },
+    {
+        "name": "T.O. Pioneer Homestead",
+        "seasonal": "Harvest",
+        "cost": {
+            "energy": "2,200",
+            "ctp": "3,333",
+            "genes": "22",
+            "studies": "142",
+            "artifacts": {
+                "Perimeter Station Upgrade": "22",
+                "Repair Nanodrones": "900",
+                "Neural Interface": "900",
+                "Flux Probe": "900",
+                "EMP Sphere": "900"
+            }
+        }
+    },
+    {
+        "name": "Scruuge Sanctum of Greed",
+        "seasonal": "Scruuge",
+        "cost": {
+            "energy": "5,500",
+            "ctp": "3,333",
+            "studies": "333",
+            "artifacts": {
+                "Gift to the Naughty": "42",
+                "Gift to the Nice": "22",
+                "Tesseract Container": "1,225",
+                "Refining Lab Chassis": "1,225",
+                "Void Shell": "1,225"
+            }
+        }
+    },
+    {
+        "name": "Scruuge Keystone Riser",
+        "seasonal": "Scruuge",
+        "cost": {
+            "energy": "1,225",
+            "studies": "120",
+            "ctp": "1,225",
+            "artifacts": {
+                "Scruuge Keystone": "12",
+                "Scruuge Keystone II Upgrade": "3",
+                "Scruuge Keystone III Upgrade": "2"
+            }
         }
     }
 ]

@@ -1,0 +1,62 @@
+[
+    {
+        "name": "Spoils of Order",
+        "desc": "Receive 3 different planet structures as rewards from elite enemies",
+        "reward": "3",
+        "duration": "2 days",
+        "img": "ccspoils1.jpg",
+        "triggers": [
+            {
+                "type": "Disable NPC"
+            }
+        ]
+    },
+    {
+        "name": "Gestures of Goodwill",
+        "img": "ccgoodwill1.jpg",
+        "desc": "Use artifacts that assist friends or legion members, on members of 10 different races",
+        "reward": "2",
+        "duration": "4 days",
+        "triggers": [
+            {
+                "type": "Use Artifact",
+                "target": "Friend"
+            }
+        ]
+    },
+    {
+        "name": "Civic Salvage",
+        "desc": "Scrap 4 different artifacts that cost Influence to use, for Complex Tech Parts",
+        "reward": "3",
+        "duration": "2 days",
+        "img": "ccsalvage1.jpg",
+        "triggers": [
+            {
+                "type": "Scrap",
+                "scrapType": "ctp",
+                "costType": "influence"
+            }
+        ]
+    },
+    {
+        "name": "Civic Delegation",
+        "desc": "Win a Hard mini-game, cast a vote, convene the council, and complete a Legion task",
+        "reward": "3",
+        "duration": "5 days",
+        "img": "ccauction1.jpg",
+        "triggers": [
+            {
+                "type": "Vote"
+            },
+            {
+                "type": "Convene Council"
+            },
+            {
+                "type": "Mini-Game"
+            },
+            {
+                "type": "Complete LM Task"
+            }
+        ]
+    }
+]

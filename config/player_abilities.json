@@ -30,5 +30,32 @@
                 "artifact": "Supel Microhaven"
             }
         ]
+    },
+    {
+        "name": "Planetary Uplift Corps",
+        "desc": "Starts an Uplift event on the planet, boosting<br>all production by 6% for 5 days.<br>If the planet is Small or smaller, this bonus doubles",
+        "img": "artifacts/petition-planet1.png",
+        "cooldown": "10 hours",
+        "buttonText": "Use",
+        "cost": {
+            "energy": "22,000"
+        },
+        "planetEffects": [
+            {
+                "type": "Increase Production",
+                "value": "12%",
+                "conditions": [
+                    {
+                        "type": "Size",
+                        "max": "S"
+                    }
+                ]
+            },
+            {
+                "type": "Increase Production",
+                "value": "6%"
+            }
+        ],
+        "message": "The planet glows with a rumble of activity..."
     }
 ]

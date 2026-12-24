@@ -559,5 +559,16 @@
             }
         ],
         "message": "An Elios Enemy appears in range..."
+    },
+    {
+        "name": "Entropic Dispatch",
+        "desc": "Adds a new Daily Challenge to your list. Uses 1111 Influence",
+        "cooldown": "2 days 8 hours",
+        "playerEffects": [
+            {
+                "type": "Add Daily Challenge"
+            }
+        ],
+        "message": "The Dispatch Interfaces hum to life..."
     }
 ]

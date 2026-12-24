@@ -364,6 +364,261 @@
             {
                 "name": "Quasi-Spacial Expander",
                 "cost": "50"
+            },
+            {
+                "name": "Scruuge Impound Yard",
+                "cost": "22",
+                "seasonal": "Scruuge"
+            },
+            {
+                "name": "Thraccti Systems Upgrade XIII",
+                "cost": "84",
+                "seasonal": "Scruuge"
+            },
+            {
+                "name": "Scruuge Bastion Apex-Rampart Upgrade",
+                "cost": "68",
+                "seasonal": "Scruuge"
+            },
+            {
+                "name": "Scruuge Hoarding Vault XVI",
+                "cost": "49",
+                "seasonal": "Scruuge"
+            },
+            {
+                "name": "Scruuge Blacklist Ledger",
+                "cost": "88",
+                "seasonal": "Scruuge"
+            },
+            {
+                "name": "Scruuge Hoardcharged Hypernode Upgrade",
+                "cost": "54",
+                "seasonal": "Scruuge"
+            },
+            {
+                "name": "Scruuge Vault Extension (2026)",
+                "cost": "5",
+                "seasonal": "Scruuge"
+            },
+            {
+                "name": "Scruuge Toll-Station",
+                "cost": "21",
+                "seasonal": "Scruuge"
+            },
+            {
+                "name": "Scruuge NetherReaver",
+                "cost": "69",
+                "seasonal": "Scruuge"
+            },
+            {
+                "name": "Scruuge Swindlecharged Hypernode Upgrade",
+                "cost": "54",
+                "seasonal": "Scruuge"
+            },
+            {
+                "name": "Scruuge Bastion Master-Keep Upgrade",
+                "cost": "68",
+                "seasonal": "Scruuge"
+            },
+            {
+                "name": "Thraccti Systems Upgrade XII",
+                "cost": "82",
+                "seasonal": "Scruuge"
+            },
+            {
+                "name": "Scruuge Plunderhaven",
+                "cost": "29",
+                "seasonal": "Scruuge"
+            },
+            {
+                "name": "Thraccti, Scruuge Defector",
+                "cost": "130",
+                "seasonal": "Scruuge"
+            },
+            {
+                "name": "Scruuge Heistcharged Hypernode Upgrade",
+                "cost": "54",
+                "seasonal": "Scruuge"
+            },
+            {
+                "name": "Scruuge Lootcharged Hypernode Upgrade",
+                "cost": "54",
+                "seasonal": "Scruuge"
+            },
+            {
+                "name": "Scruuge Seizecharged Hypernode Upgrade",
+                "cost": "54",
+                "seasonal": "Scruuge"
+            },
+            {
+                "name": "Scruuge Reavecharged Hypernode Upgrade",
+                "cost": "54",
+                "seasonal": "Scruuge"
+            },
+            {
+                "name": "Scruuge Snipecharged Hypernode Upgrade",
+                "cost": "54",
+                "seasonal": "Scruuge"
+            },
+            {
+                "name": "Scruuge Pilfercharged Hypernode Upgrade",
+                "cost": "54",
+                "seasonal": "Scruuge"
+            },
+            {
+                "name": "Scruuge Raidcharged Hypernode Upgrade",
+                "cost": "54",
+                "seasonal": "Scruuge"
+            },
+            {
+                "name": "Scruuge Plundercharged Hypernode Upgrade",
+                "cost": "54",
+                "seasonal": "Scruuge"
+            },
+            {
+                "name": "Scruuge Greedcharged Hypernode Upgrade",
+                "cost": "54",
+                "seasonal": "Scruuge"
+            },
+            {
+                "name": "Scruuge Megacharged Hypernode Upgrade",
+                "cost": "54",
+                "seasonal": "Scruuge"
+            },
+            {
+                "name": "Scruuge Overcharged Hypernode Upgrade",
+                "cost": "50",
+                "seasonal": "Scruuge"
+            },
+            {
+                "name": "Scruuge Charged Hypernode Upgrade",
+                "cost": "42",
+                "seasonal": "Scruuge"
+            },
+            {
+                "name": "Scruuge Hypernode",
+                "cost": "54",
+                "seasonal": "Scruuge"
+            },
+            {
+                "name": "Thraccti Systems Upgrade XI",
+                "cost": "80",
+                "seasonal": "Scruuge"
+            },
+            {
+                "name": "Thraccti Systems Upgrade X",
+                "cost": "78",
+                "seasonal": "Scruuge"
+            },
+            {
+                "name": "Thraccti Systems Upgrade IX",
+                "cost": "78",
+                "seasonal": "Scruuge"
+            },
+            {
+                "name": "Thraccti Systems Upgrade VIII",
+                "cost": "78",
+                "seasonal": "Scruuge"
+            },
+            {
+                "name": "Thraccti Systems Upgrade VII",
+                "cost": "78",
+                "seasonal": "Scruuge"
+            },
+            {
+                "name": "Scruuge Bastion Nexus-Ward Upgrade",
+                "cost": "68",
+                "seasonal": "Scruuge"
+            },
+            {
+                "name": "Thraccti Systems Upgrade VI",
+                "cost": "74",
+                "seasonal": "Scruuge"
+            },
+            {
+                "name": "Scruuge Bastion Max-Hold Upgrade",
+                "cost": "68",
+                "seasonal": "Scruuge"
+            },
+            {
+                "name": "Thraccti Systems Upgrade V",
+                "cost": "74",
+                "seasonal": "Scruuge"
+            },
+            {
+                "name": "Scruuge Bastion Hyperfort Upgrade",
+                "cost": "68",
+                "seasonal": "Scruuge"
+            },
+            {
+                "name": "Thraccti Systems Upgrade IV",
+                "cost": "74",
+                "seasonal": "Scruuge"
+            },
+            {
+                "name": "Scruuge Bastion Omnigrid Upgrade",
+                "cost": "64",
+                "seasonal": "Scruuge"
+            },
+            {
+                "name": "Thraccti Systems Upgrade III",
+                "cost": "74",
+                "seasonal": "Scruuge"
+            },
+            {
+                "name": "Scruuge Bastion Perimatrix Upgrade",
+                "cost": "64",
+                "seasonal": "Scruuge"
+            },
+            {
+                "name": "Thraccti Systems Upgrade II",
+                "cost": "74",
+                "seasonal": "Scruuge"
+            },
+            {
+                "name": "Scruuge Bastion Bulwark Upgrade",
+                "cost": "60",
+                "seasonal": "Scruuge"
+            },
+            {
+                "name": "Thraccti Systems Upgrade",
+                "cost": "66",
+                "seasonal": "Scruuge"
+            },
+            {
+                "name": "Scruuge Bastion Gauntlet Upgrade",
+                "cost": "60",
+                "seasonal": "Scruuge"
+            },
+            {
+                "name": "Scruuge Bastion Acropolis Upgrade",
+                "cost": "60",
+                "seasonal": "Scruuge"
+            },
+            {
+                "name": "Scruuge Bastion Fortress Upgrade",
+                "cost": "60",
+                "seasonal": "Scruuge"
+            },
+            {
+                "name": "Scruuge Bastion Citadel Upgrade",
+                "cost": "60",
+                "seasonal": "Scruuge"
+            },
+            {
+                "name": "Scruuge Bastion Stronghold Upgrade",
+                "cost": "52",
+                "seasonal": "Scruuge"
+            },
+            {
+                "name": "Scruuge Fortified Bastion Upgrade",
+                "cost": "52",
+                "seasonal": "Scruuge"
+            },
+            {
+                "name": "Scruuge Bastion",
+                "cost": "68",
+                "seasonal": "Scruuge"
             }
         ]
     },

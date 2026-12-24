@@ -665,6 +665,7 @@ Domain:Cursed Bargains
 
 	Section:Other GP
 		Tours of the Seeker
+		The Scenic Route
 
 Domain:Bane
 
@@ -842,6 +843,7 @@ Domain:Scruuge
 		Scruuge Towering Things
 		Scruuge Envied Favorite Things
 		Scruuge Boundless Favorite Things
+		Scruuge Peerless Favorite Things
 		
 	Section:Disable Scruuge Ships
 		Naughty or Nice?
@@ -849,16 +851,23 @@ Domain:Scruuge
 	Section:Hoarding Vaults (GP)
 		Collector's Guild Agreements
 		Curator's Guild Agreements
+		Appraiser's Guild Agreements
 		
 	Section:Influence Zone
 		Coveted Claim
 		Coveted Accession
+		Coveted Eminence
+		
+	Section:Mini-Game
+		Net Gains
+		Trawling for Trouble
 		
 	Section:Raid Base
 		Hullbuster Sale
 		Ultimate Heist
 		Fifth-Order Heist
 		NetherReaver Nights
+		Grand Larceny
 		
 	Section:Raid Players
 		Doorbuster Sale
@@ -876,15 +885,18 @@ Domain:Scruuge
 		The Keystone Tunnels
 		The Keystone Pinnacle
 		The Keystone Summit
+		The Keystone Zenith
 		Snares of Density
 		
 	Section:Scrap
 		Gifted Reclamation
+		Returns Department
 		
 	Section:Thraccti
 		Loyal Piracy
 		Defector's Loyalty
 		Defector's Hideaway
+		Defector's Standing
 		
 	Section:Use Gifts
 		Seasonal Variety
@@ -895,6 +907,9 @@ Domain:Scruuge
 	Section:Other GP
 		Piracy Guild Agreements
 		Taking a Toll
+		Confiscation Prestige
+		Persons of Interest
+		Hoarder's Luck
 		
 	Section:Other
 		Moon Reflections
@@ -903,6 +918,7 @@ Domain:Scruuge
 		Otherworldly Gifts
 		The Scruuge Consensus
 		Scruuge Solitude
+		Frozen Assets
 
 Domain:Synesthetic
 

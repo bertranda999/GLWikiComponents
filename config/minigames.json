@@ -129,5 +129,8 @@
             ]
         },
         "rules": "3 of your 10 crew are cursed. You win when all cursed crew are quarantined.<br><br>Each turn, Ask a crew member or Quarantine one. An asked crew member states their role and one fact about the current situation. They can be asked again, possibly for new information, after 2 turns have passed.<br><br>Trusted roles:<br>Interrogator — names one crew member and whether they are trusted or cursed.<br>Medic — names two crew, at least one of whom is cursed.<br>Sentry — names several crew and exactly how many of them are cursed.<br>Cursed roles:<br>Whisperer — claims a trusted role and gives false information.<br>Corruptor — claims a trusted role and gives false information. One trusted crew member also gives false information until the Corruptor is quarantined.<br>Mimic — claims a trusted role and gives false information. The Mimic does not register as cursed to the Sentry.<br>A wrong quarantine wastes the turn. That crew member stops answering questions and can no longer be cursed. You lose after 3 wrong quarantines.<br><br>Every 4 turns, the curse converts one trusted crew member.<br><br>A correctly quarantined crew member reveals their true role and confesses that one other crew member is trusted.<br><br>Hover a crew member or a statement to see it drawn on the board as arrows from the speaker to the crew they name: red arrows mean the speaker calls them cursed, blue arrows mean trusted, dotted means one or some of the many.<br><br>You lose if the cursed count reaches 7, if 14 turns pass, or if the timer expires."
+    },
+    {
+        "name": "Tractor Net"
     }
 ]

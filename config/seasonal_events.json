@@ -1817,6 +1817,250 @@
                 "type": "Increase Genes Production",
                 "value": "22%"
             }
+        ],
+        "start": "1 Nov 2026",
+        "end": "8 Nov 2026"
+    },
+    {
+        "name": "Era of Harvest (2026)",
+        "seasonalEventTypes": [
+            "Harvest"
+        ],
+        "lore": "The Terran Outsiders begin their Era of Harvest: a period of aggressive colonization in contested territory. With their reach spreading faster than ever, it's clear that some new kind of technology is being used.",
+        "medals": [
+            "Frontier Guild Agreements",
+            "Challenging Colonies",
+            "Shields of the Frontier",
+            "The Harvest Imperative",
+            "Colonial Reclamation",
+            "Conflicting Territory",
+            "Vearon's Fortune",
+            "Vearon's Wealth",
+            "Outsider's Embrace",
+            "Compacted Harvest",
+            "Frontier Synchrony",
+            "Making Landfall"
+        ],
+        "additionalEffectDescription": "Planet colonizations will sometimes cause the Archotage Power Grid effect, or reveal various Paths.",
+        "artifactMarket": [
+            {
+                "name": "T.O. Harvest Vault XVI",
+                "cost": "44"
+            },
+            {
+                "name": "Harvest Shield XIV Upgrade",
+                "cost": "56"
+            },
+            {
+                "name": "Harvest Aegis XIII Upgrade",
+                "cost": "64"
+            },
+            {
+                "name": "T.O. Landfall Beacon",
+                "cost": "22"
+            },
+            {
+                "name": "T.O. Colony Ark",
+                "cost": "19"
+            },
+            {
+                "name": "HyperNexus Power Shunt",
+                "cost": "21"
+            },
+            {
+                "name": "Phase II Ravyn Cloak Upgrade",
+                "cost": "66"
+            },
+            {
+                "name": "Phase III Ravyn Cloak Upgrade",
+                "cost": "66"
+            },
+            {
+                "name": "Ravyn, Covert Operative",
+                "cost": "126"
+            },
+            {
+                "name": "Harvest Shield IV Upgrade",
+                "cost": "46"
+            },
+            {
+                "name": "Harvest Shield V Upgrade",
+                "cost": "46"
+            },
+            {
+                "name": "Harvest Shield VI Upgrade",
+                "cost": "46"
+            },
+            {
+                "name": "Harvest Shield VII Upgrade",
+                "cost": "47"
+            },
+            {
+                "name": "Harvest Shield VIII Upgrade",
+                "cost": "48"
+            },
+            {
+                "name": "Harvest Shield IX Upgrade",
+                "cost": "50"
+            },
+            {
+                "name": "Harvest Shield X Upgrade",
+                "cost": "51"
+            },
+            {
+                "name": "Harvest Shield XI Upgrade",
+                "cost": "51"
+            },
+            {
+                "name": "Harvest Shield XII Upgrade",
+                "cost": "53"
+            },
+            {
+                "name": "Harvest Shield XIII Upgrade",
+                "cost": "54"
+            },
+            {
+                "name": "Harvest Shield III Upgrade",
+                "cost": "45"
+            },
+            {
+                "name": "Harvest Shield II Upgrade",
+                "cost": "44"
+            },
+            {
+                "name": "Harvest Aegis XI Upgrade",
+                "cost": "64"
+            },
+            {
+                "name": "Harvest Aegis XII Upgrade",
+                "cost": "64"
+            },
+            {
+                "name": "Harvest Shield Upgrade",
+                "cost": "39"
+            },
+            {
+                "name": "Harvest Aegis X Upgrade",
+                "cost": "64"
+            },
+            {
+                "name": "Harvest Shield",
+                "cost": "50"
+            },
+            {
+                "name": "Harvest Aegis IX Upgrade",
+                "cost": "64"
+            },
+            {
+                "name": "Harvest Aegis VIII Upgrade",
+                "cost": "64"
+            },
+            {
+                "name": "Harvest Aegis VII Upgrade",
+                "cost": "64"
+            },
+            {
+                "name": "Harvest Aegis VI Upgrade",
+                "cost": "64"
+            },
+            {
+                "name": "Harvest Aegis V Upgrade",
+                "cost": "64"
+            },
+            {
+                "name": "Harvest Aegis IV Upgrade",
+                "cost": "64"
+            },
+            {
+                "name": "Harvest Aegis III Upgrade",
+                "cost": "64"
+            },
+            {
+                "name": "Harvest Aegis II Upgrade",
+                "cost": "64"
+            },
+            {
+                "name": "Harvest Aegis Upgrade",
+                "cost": "55"
+            },
+            {
+                "name": "Harvest Aegis",
+                "cost": "76"
+            }
+        ],
+        "scanDiscoveries": [
+            "Universal Omni-Harvesters",
+            "Harvested Genomics",
+            "Biosphere Gyres"
+        ],
+        "minigames": [
+            "Habitat Claims"
+        ],
+        "planetaryEvents": [
+            "Archotage Power Grid",
+            "Path of Obscurity",
+            "Path of Terraforming",
+            "Path of Metropolis"
+        ],
+        "influenceZone": "Terran Outsiders Perimeter",
+        "serviceTerminal": [
+            "Systematic Harvest"
+        ],
+        "petitionerSuite": [
+            "Harvesting Initiative"
+        ],
+        "ctl": [
+            "T.O. Pioneer Homestead"
+        ],
+        "dailyChallenges": [
+            "Border Habitats",
+            "Frontier Infrastructure"
+        ],
+        "end": "11 Dec 2026",
+        "start": "1 Nov 2026",
+        "galaxyWheel": [
+            {
+                "T.O. Drop Pod": "Uncommon"
+            }
+        ]
+    },
+    {
+        "name": "The Scruuge (2026)",
+        "additionalEffectDescription": "Completing Daily Missions will sometimes reward a bonus Scruuge Resupply Depot. Ships with Neutronium may also receive a Scruuge Thavix-Snare.<br>The Scruuge randomly blockade planets, spawning Scruuge Hijacker ships.",
+        "playerEffects": [
+            {
+                "type": "Daily Mission Drop",
+                "drop": "Scruuge Resupply Depot"
+            },
+            {
+                "type": "Daily Mission Drop",
+                "drop": "Scruuge Thavix-Snare",
+                "requirement": "Neutronium"
+            },
+            {
+                "type": "Scan Drop",
+                "drops": [
+                    "Scruuge Keystone",
+                    "Scruuge Keystone II Upgrade",
+                    "Scruuge Keystone III Upgrade",
+                    "Scruuge Keystone IV Upgrade",
+                    "Scruuge Keystone V Upgrade",
+                    "Scruuge Keystone VI Upgrade",
+                    "Scruuge Keystone VII Upgrade",
+                    "Scruuge Keystone VIII Upgrade"
+                ]
+            }
+        ],
+        "influenceZone": "Scruuge Perimeter",
+        "lore": "The Scruuge are a sect of radical idealists, motivated by greed and deeply envious of others. They directly interfere with trade and government aid programs, blockading planets and stealing gifts.",
+        "newNpcs": [
+            "Vault-KR7, Scruuge Depository"
+        ],
+        "supporterBonus": [
+            "Gift of Redemption"
+        ],
+        "dailyReward": [
+            "Gift of Far Futures (2026)"
         ]
     }
 ]

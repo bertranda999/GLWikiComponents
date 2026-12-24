@@ -4025,7 +4025,22 @@
         "extract": false,
         "mp": 2,
         "ap": 1,
-        "at": 3000
+        "at": 3000,
+        "ability": {
+            "name": "Phase 2 Upgrade",
+            "desc": "Upgrades Arsenal and Ability to Phase 2.<br>Adds +1 Mining/Artifact and +3k attack to the Tower.<br>Costs 8 Green Badges + 500 Energy and 1 Charge.",
+            "message": "You successfully perform the upgrades.",
+            "planetEffects": [
+                {
+                    "type": "Upgrade",
+                    "new": "Psyshade Arsenal II"
+                }
+            ],
+            "cost": {
+                "green": "8",
+                "energy": "500"
+            }
+        }
     },
     {
         "name": "Psyshade Arsenal II",
@@ -4036,7 +4051,22 @@
         "extract": false,
         "mp": 3,
         "ap": 2,
-        "at": 6000
+        "at": 6000,
+        "ability": {
+            "name": "Phase 3 Upgrade",
+            "desc": "Upgrades Arsenal and Ability to Phase 3.<br>Adds +1 Mining/Artifact and +6000 attack to the Tower.<br>Costs 15 Green Badges + 1000 Energy and 1 Charge.",
+            "message": "You successfully perform the upgrades.",
+            "planetEffects": [
+                {
+                    "type": "Upgrade",
+                    "new": "Psyshade Arsenal III"
+                }
+            ],
+            "cost": {
+                "green": "15",
+                "energy": "1,000"
+            }
+        }
     },
     {
         "name": "Psyshade Arsenal III",
@@ -4164,6 +4194,18 @@
         "bat": 70
     },
     {
+        "name": "Scruuge Keystone VIII",
+        "base": "Scruuge Keystone",
+        "size": 1,
+        "limit": 1,
+        "limited": false,
+        "extract": false,
+        "mp": 12,
+        "ap": 7,
+        "rp": 16,
+        "bat": 80
+    },
+    {
         "name": "Gene-Root Pavilion",
         "size": 2,
         "limit": 2,
@@ -4234,6 +4276,15 @@
         "ap": 1,
         "rp": 3,
         "bc": 18
+    },
+    {
+        "name": "Adumbrate Atehnaeum",
+        "size": 1,
+        "limit": 1,
+        "limited": false,
+        "extract": false,
+        "ap": 2,
+        "brp": 4
     },
     {
         "name": "Farselle Paravault",
@@ -5178,7 +5229,31 @@
         "extract": false,
         "mp": 2,
         "ap": 2,
-        "bat": 22
+        "bat": 22,
+        "ability": {
+            "name": "V2 Upgrade",
+            "desc": "Upgrades Strider and Ability to Version 2.<br>Adds +1 Artifact +2 Mining and +22% Attack to the Strider.<br>Must be a Builder / Guard / or Raider to use.<br>Costs 900 Dark Badges and 1 Charge.",
+            "planetEffects": [
+                {
+                    "type": "Upgrade",
+                    "new": "Dark Mega-Strider v2"
+                }
+            ],
+            "cost": {
+                "dark": "900"
+            },
+            "restrictions": [
+                {
+                    "type": "Profession",
+                    "professions": [
+                        "Builder",
+                        "Guard",
+                        "Raider"
+                    ]
+                }
+            ],
+            "message": "You successfully perform the upgrades."
+        }
     },
     {
         "name": "Dark Mega-Strider v2",
@@ -5189,7 +5264,31 @@
         "extract": false,
         "mp": 4,
         "ap": 3,
-        "bat": 44
+        "bat": 44,
+        "ability": {
+            "name": "V3 Upgade",
+            "desc": "Upgrades Strider and Ability to Version 3.<br>Adds +1 Artifact +2 Mining and +22% Attack to the Strider.<br>Must be a Builder / Guard / or Raider to use.<br>Costs 2000 Dark Badges and 1 Charge.",
+            "planetEffects": [
+                {
+                    "type": "Upgrade",
+                    "new": "Dark Mega-Strider v3"
+                }
+            ],
+            "cost": {
+                "dark": "2,000"
+            },
+            "restrictions": [
+                {
+                    "type": "Profession",
+                    "professions": [
+                        "Builder",
+                        "Guard",
+                        "Raider"
+                    ]
+                }
+            ],
+            "message": "You successfully perform the upgrades."
+        }
     },
     {
         "name": "Dark Mega-Strider v3",
@@ -5200,7 +5299,31 @@
         "extract": false,
         "mp": 6,
         "ap": 4,
-        "bat": 66
+        "bat": 66,
+        "ability": {
+            "name": "V4 Upgade",
+            "desc": "Upgrades Strider and Ability to Version 4.<br>Adds +1 Artifact +2 Mining and +22% Attack to the Strider.<br>Must be a Builder / Guard / or Raider to use.<br>Costs 5000 Dark Badges and 1 Charge.",
+            "planetEffects": [
+                {
+                    "type": "Upgrade",
+                    "new": "Dark Mega-Strider v4"
+                }
+            ],
+            "cost": {
+                "dark": "5,000"
+            },
+            "restrictions": [
+                {
+                    "type": "Profession",
+                    "professions": [
+                        "Builder",
+                        "Guard",
+                        "Raider"
+                    ]
+                }
+            ],
+            "message": "You successfully perform the upgrades."
+        }
     },
     {
         "name": "Dark Mega-Strider v4",
@@ -6516,7 +6639,36 @@
         "ap": 1,
         "rp": 1,
         "brp": 2,
-        "c": 333
+        "c": 333,
+        "ability": {
+            "name": "V2 Upgrade",
+            "desc": "Upgrades Hex-Loom to V2<br>Adds +1 Mining +1 Research +2% Research<br>Planet must have at least 5 other distinct Bane Structures.<br>Costs 13 Hallows Bane Tricks and 2222 Energy",
+            "message": "You successfully perform the upgrades.",
+            "planetEffects": [
+                {
+                    "type": "Upgrade",
+                    "new": "Bane Hex-Loom v2"
+                }
+            ],
+            "cost": {
+                "energy": "2,222",
+                "artifacts": [
+                    {
+                        "name": "Hallows Bane Trick",
+                        "count": "13"
+                    }
+                ]
+            },
+            "restriction": [
+                {
+                    "type": "Existing Structures",
+                    "tags": [
+                        "Bane"
+                    ],
+                    "min": "5"
+                }
+            ]
+        }
     },
     {
         "name": "Bane Hex-Loom v2",
@@ -6529,7 +6681,36 @@
         "ap": 1,
         "rp": 2,
         "brp": 4,
-        "c": 333
+        "c": 333,
+        "ability": {
+            "name": "V3 Upgrade",
+            "desc": "Upgrades Hex-Loom to V3<br>Adds +1 Mining +1 Artifact +1 Research +333 Cloak +2% Research<br>Planet must have at least 7 other distinct Bane Structures.<br>Costs 33 Hallows Bane Tricks and 4444 Energy",
+            "message": "You successfully perform the upgrades.",
+            "planetEffects": [
+                {
+                    "type": "Upgrade",
+                    "new": "Bane Hex-Loom v3"
+                }
+            ],
+            "cost": {
+                "energy": "4,444",
+                "artifacts": [
+                    {
+                        "name": "Hallows Bane Trick",
+                        "count": "33"
+                    }
+                ]
+            },
+            "restriction": [
+                {
+                    "type": "Existing Structures",
+                    "tags": [
+                        "Bane"
+                    ],
+                    "min": "7"
+                }
+            ]
+        }
     },
     {
         "name": "Bane Hex-Loom v3",
@@ -6542,7 +6723,36 @@
         "ap": 2,
         "rp": 3,
         "brp": 6,
-        "c": 666
+        "c": 666,
+        "ability": {
+            "name": "V4 Upgrade",
+            "desc": "Upgrades Hex-Loom to V4<br>Adds +1 Mining +1 Artifact +1 Research +2% Research +1 hr Invade Timer<br>Planet must have at least 9 other distinct Bane Structures.<br>Costs 66 Hallows Bane Tricks and 6666 Energy",
+            "message": "You successfully perform the upgrades.",
+            "planetEffects": [
+                {
+                    "type": "Upgrade",
+                    "new": "Bane Hex-Loom v4"
+                }
+            ],
+            "cost": {
+                "energy": "6,666",
+                "artifacts": [
+                    {
+                        "name": "Hallows Bane Trick",
+                        "count": "66"
+                    }
+                ]
+            },
+            "restriction": [
+                {
+                    "type": "Existing Structures",
+                    "tags": [
+                        "Bane"
+                    ],
+                    "min": "9"
+                }
+            ]
+        }
     },
     {
         "name": "Bane Hex-Loom v4",
@@ -7093,6 +7303,17 @@
         "c": 1300
     },
     {
+        "name": "Scruuge Hoarding Vault XVI",
+        "base": "Scruuge Hoarding Vault",
+        "size": 2,
+        "limit": 2,
+        "limited": false,
+        "extract": false,
+        "ap": 8,
+        "aps": 19000,
+        "c": 1500
+    },
+    {
         "name": "Scruuge Plunderhaven",
         "size": 2,
         "limit": 2,
@@ -7560,7 +7781,27 @@
         "limited": true,
         "extract": false,
         "ap": 1,
-        "rp": 3
+        "rp": 3,
+        "ability": {
+            "name": "V2 Upgrade",
+            "desc": "Upgrades Orrery and Ability to Version 2.<br>Adds +1 Artifact +2 Research and +500 Research Storage.<br>Must have 1500+ planets scanned in your database.<br>Costs 1111 CTP and 1 Charge.",
+            "planetEffects": [
+                {
+                    "type": "Upgrade",
+                    "new": "Astrometrics Orrery v2"
+                }
+            ],
+            "cost": {
+                "ctp": "1,111"
+            },
+            "restrictions": [
+                {
+                    "type": "Planets Scanned",
+                    "min": "1,500"
+                }
+            ],
+            "message": "You successfully perform the upgrades."
+        }
     },
     {
         "name": "Astrometrics Orrery v2",
@@ -7571,7 +7812,27 @@
         "extract": false,
         "ap": 2,
         "rp": 5,
-        "rps": 500
+        "rps": 500,
+        "ability": {
+            "name": "V3 Upgrade",
+            "desc": "Upgrades Orrery and Ability to Version 3.<br>Adds +1 Artifact +2 Research and +600 Research Storage.<br>Must have 2200+ planets scanned in your database.<br>Costs 2222 CTP and 1 Charge.",
+            "planetEffects": [
+                {
+                    "type": "Upgrade",
+                    "new": "Astrometrics Orrery v3"
+                }
+            ],
+            "cost": {
+                "ctp": "2,222"
+            },
+            "restrictions": [
+                {
+                    "type": "Planets Scanned",
+                    "min": "2,200"
+                }
+            ],
+            "message": "You successfully perform the upgrades."
+        }
     },
     {
         "name": "Astrometrics Orrery v3",
@@ -7582,7 +7843,27 @@
         "extract": false,
         "ap": 3,
         "rp": 7,
-        "rps": 1100
+        "rps": 1100,
+        "ability": {
+            "name": "V4 Upgrade",
+            "desc": "Upgrades Orrery and Ability to Version 4.<br>Adds +1 Artifact +2 Research and +700 Research Storage.<br>Must have 2900+ planets scanned in your database.<br>Costs 3333 CTP and 1 Charge.",
+            "planetEffects": [
+                {
+                    "type": "Upgrade",
+                    "new": "Astrometrics Orrery v4"
+                }
+            ],
+            "cost": {
+                "ctp": "3,333"
+            },
+            "restrictions": [
+                {
+                    "type": "Planets Scanned",
+                    "min": "2,900"
+                }
+            ],
+            "message": "You successfully perform the upgrades."
+        }
     },
     {
         "name": "Astrometrics Orrery v4",
@@ -7593,7 +7874,27 @@
         "extract": false,
         "ap": 4,
         "rp": 9,
-        "rps": 1800
+        "rps": 1800,
+        "ability": {
+            "name": "V5 Upgrade",
+            "desc": "Upgrades Orrery and Ability to Version 5.<br>Adds +2 Artifact +2 Research and +800 Research Storage.<br>Must have 3500+ planets scanned in your database.<br>Costs 4444 CTP and 1 Charge.",
+            "planetEffects": [
+                {
+                    "type": "Upgrade",
+                    "new": "Astrometrics Orrery v5"
+                }
+            ],
+            "cost": {
+                "ctp": "4,444"
+            },
+            "restrictions": [
+                {
+                    "type": "Planets Scanned",
+                    "min": "3,500"
+                }
+            ],
+            "message": "You successfully perform the upgrades."
+        }
     },
     {
         "name": "Astrometrics Orrery v5",
@@ -10451,7 +10752,30 @@
         "extract": false,
         "mp": 2,
         "ap": 1,
-        "bap": 2
+        "bap": 2,
+        "ability": {
+            "name": "V2 Upgrade",
+            "desc": "Upgrades Hangar to V2<br>Adds +2 Mining +1% Influence<br>Planet must have at least 5 other Lepus Structures.<br>Costs 5500 Energy",
+            "message": "You successfully perform the upgrades.",
+            "planetEffects": [
+                {
+                    "type": "Upgrade",
+                    "new": "Supel Biomech Hangar v2"
+                }
+            ],
+            "cost": {
+                "energy": "5500"
+            },
+            "restriction": [
+                {
+                    "type": "Existing Structures",
+                    "tags": [
+                        "Lepus"
+                    ],
+                    "min": "5"
+                }
+            ]
+        }
     },
     {
         "name": "Supel Biomech Hangar v2",
@@ -10463,7 +10787,30 @@
         "mp": 4,
         "ap": 1,
         "bap": 2,
-        "bip": 1
+        "bip": 1,
+        "ability": {
+            "name": "V3 Upgrade",
+            "desc": "Upgrades Hangar to V3<br>Adds +2 Mining +2 Artifact<br>Planet must have at least 7 other Lepus Structures.<br>Costs 9000 Energy",
+            "message": "You successfully perform the upgrades.",
+            "planetEffects": [
+                {
+                    "type": "Upgrade",
+                    "new": "Supel Biomech Hangar v3"
+                }
+            ],
+            "cost": {
+                "energy": "9000"
+            },
+            "restriction": [
+                {
+                    "type": "Existing Structures",
+                    "tags": [
+                        "Lepus"
+                    ],
+                    "min": "7"
+                }
+            ]
+        }
     },
     {
         "name": "Supel Biomech Hangar v3",
@@ -10475,7 +10822,30 @@
         "mp": 6,
         "ap": 3,
         "bap": 2,
-        "bip": 1
+        "bip": 1,
+        "ability": {
+            "name": "V4 Upgrade",
+            "desc": "Upgrades Hangar to V4<br>Adds +1% Artifact<br>Planet must have at least 9 other Lepus Structures.<br>Costs 12000 Energy",
+            "message": "You successfully perform the upgrades.",
+            "planetEffects": [
+                {
+                    "type": "Upgrade",
+                    "new": "Supel Biomech Hangar v4"
+                }
+            ],
+            "cost": {
+                "energy": "9000"
+            },
+            "restriction": [
+                {
+                    "type": "Existing Structures",
+                    "tags": [
+                        "Lepus"
+                    ],
+                    "min": "9"
+                }
+            ]
+        }
     },
     {
         "name": "Supel Biomech Hangar v4",
@@ -10913,7 +11283,31 @@
         "extract": false,
         "ap": 2,
         "rp": 7,
-        "rps": 5200
+        "rps": 5200,
+        "ability": {
+            "name": "V2 Upgrade",
+            "desc": "Upgrades Geneworks to V2<br>Adds +2% Research production<br>Planet must have at least 2 other distinct structures that use or are built with Neutronium.<br>Costs 1100 Neutronium and 11 Evolution Genes.",
+            "planetEffects": [
+                {
+                    "type": "Upgrade",
+                    "new": "Thavix Geneworks v2"
+                }
+            ],
+            "cost": {
+                "genes": "11",
+                "neutronium": "1,100"
+            },
+            "restrictions": [
+                {
+                    "type": "Existing Structures",
+                    "tags": [
+                        "Neutronium"
+                    ],
+                    "min": "2"
+                }
+            ],
+            "message": "You successfully perform the upgrades."
+        }
     },
     {
         "name": "Thavix Geneworks v2",
@@ -10925,7 +11319,31 @@
         "ap": 2,
         "rp": 7,
         "brp": 2,
-        "rps": 5200
+        "rps": 5200,
+        "ability": {
+            "name": "V3 Upgrade",
+            "desc": "Upgrades Geneworks to V3<br>Adds +1 Research +1 Artifact +250 Influence storage<br>Must have at least 3 other distinct structures that use / built with Neutronium.<br>Costs 2200 Neutronium and 18 Evolution Genes.",
+            "planetEffects": [
+                {
+                    "type": "Upgrade",
+                    "new": "Thavix Geneworks v3"
+                }
+            ],
+            "cost": {
+                "genes": "18",
+                "neutronium": "2,200"
+            },
+            "restrictions": [
+                {
+                    "type": "Existing Structures",
+                    "tags": [
+                        "Neutronium"
+                    ],
+                    "min": "3"
+                }
+            ],
+            "message": "You successfully perform the upgrades."
+        }
     },
     {
         "name": "Thavix Geneworks v3",
@@ -10938,7 +11356,31 @@
         "rp": 8,
         "brp": 2,
         "rps": 5200,
-        "ips": 250
+        "ips": 250,
+        "ability": {
+            "name": "V4 Upgrade",
+            "desc": "Upgrades Geneworks to V4<br>Adds +2% Artifact +150 Influence storage<br>Planet must have at least 4 other distinct structures that use or are built with Neutronium.<br>Costs 3800 Neutronium and 28 Evolution Genes.",
+            "planetEffects": [
+                {
+                    "type": "Upgrade",
+                    "new": "Thavix Geneworks v4"
+                }
+            ],
+            "cost": {
+                "genes": "28",
+                "neutronium": "3,800"
+            },
+            "restrictions": [
+                {
+                    "type": "Existing Structures",
+                    "tags": [
+                        "Neutronium"
+                    ],
+                    "min": "3"
+                }
+            ],
+            "message": "You successfully perform the upgrades."
+        }
     },
     {
         "name": "Thavix Geneworks v4",
@@ -11285,7 +11727,29 @@
         "extract": false,
         "rp": 6,
         "ip": 1,
-        "bp": 22
+        "bp": 22,
+        "ability": {
+            "name": "Bio-Symposium",
+            "desc": "Generates 1 Evolution Gene for each loyal Biologist in your legion up to a maximum of 22 per use. Costs 2200 influence",
+            "playerEffects": [
+                {
+                    "type": "Grant Genes",
+                    "min": "0",
+                    "max": "22",
+                    "scaleFactor": {
+                        "type": "Loyal Legion Profession",
+                        "professions": [
+                            "Biologist"
+                        ]
+                    }
+                }
+            ],
+            "cost": {
+                "influence": "2,200",
+                "energy": "2,200"
+            },
+            "message": ""
+        }
     },
     {
         "name": "Tree of Harmony",
@@ -11332,7 +11796,30 @@
         "extract": false,
         "ap": 2,
         "rp": 3,
-        "brp": 3
+        "brp": 3,
+        "ability": {
+            "name": "V2 Upgrade",
+            "desc": "Upgrades Sacarium to V2<br>Adds +1 Artifact +2 Research<br>Costs 13 Evolution Genes. Planet must have 15+ other unique non-standard non-extractable structures that produce 2+ research",
+            "planetEffects": [
+                {
+                    "type": "Upgrade",
+                    "new": "Bane Phage Sacrarium v2"
+                }
+            ],
+            "cost": {
+                "genes": "13"
+            },
+            "restrictions": [
+                {
+                    "type": "Existing Planet Structures",
+                    "stat": "rp",
+                    "statMin": "2",
+                    "min": "15",
+                    "extractable": "False"
+                }
+            ],
+            "message": "You successfully perform the upgrades."
+        }
     },
     {
         "name": "Bane Phage Sacrarium v2",
@@ -11343,7 +11830,30 @@
         "extract": false,
         "ap": 3,
         "rp": 5,
-        "brp": 3
+        "brp": 3,
+        "ability": {
+            "name": "V3 Upgrade",
+            "desc": "Upgrades to Sacarium to V3<br>Adds +2 Research +2% Research<br>Costs 18 Evolution Genes. Planet must have 25+ other unique non-standard non-extractable structures that produce 2+ research",
+            "planetEffects": [
+                {
+                    "type": "Upgrade",
+                    "new": "Bane Phage Sacrarium v3"
+                }
+            ],
+            "cost": {
+                "genes": "18"
+            },
+            "restrictions": [
+                {
+                    "type": "Existing Planet Structures",
+                    "stat": "rp",
+                    "statMin": "2",
+                    "min": "25",
+                    "extractable": "False"
+                }
+            ],
+            "message": "You successfully perform the upgrades."
+        }
     },
     {
         "name": "Bane Phage Sacrarium v3",
@@ -11354,7 +11864,30 @@
         "extract": false,
         "ap": 3,
         "rp": 6,
-        "brp": 5
+        "brp": 5,
+        "ability": {
+            "name": "V4 Upgrade",
+            "desc": "Upgrades Sacarium to V3<br>Adds +2 Artifact +2% Research<br>Costs 26 Evolution Genes. Planet must have 35+ other unique non-standard non-extractable structures that produce 2+ research",
+            "planetEffects": [
+                {
+                    "type": "Upgrade",
+                    "new": "Bane Phage Sacrarium v3"
+                }
+            ],
+            "cost": {
+                "genes": "26"
+            },
+            "restrictions": [
+                {
+                    "type": "Existing Planet Structures",
+                    "stat": "rp",
+                    "statMin": "2",
+                    "min": "35",
+                    "extractable": "False"
+                }
+            ],
+            "message": "You successfully perform the upgrades."
+        }
     },
     {
         "name": "Bane Phage Sacrarium v4",
@@ -11365,7 +11898,22 @@
         "extract": false,
         "ap": 5,
         "rp": 6,
-        "brp": 7
+        "brp": 7,
+        "ability": {
+            "name": "Phage Experiment",
+            "desc": "Creates a vile Phage experiment from the Sacarium. Costs 11 Evolution Genes",
+            "playerEffects": [
+                {
+                    "type": "Grants",
+                    "artifact": "Bane Phage Entity"
+                }
+            ],
+            "cost": {
+                "genes": "11",
+                "energy": "666"
+            },
+            "message": "You acquire:<br>1 Dark Phage Entity(Artifact)"
+        }
     },
     {
         "name": "Chuhn Reclamation Drone",
@@ -12610,6 +13158,18 @@
         "ips": 300
     },
     {
+        "name": "Eternal Electorum",
+        "size": 2,
+        "limit": 1,
+        "limited": false,
+        "extract": false,
+        "ap": 2,
+        "rp": 3,
+        "ip": 4,
+        "bip": 2,
+        "ips": 500
+    },
+    {
         "name": "T.O. Drop Pod",
         "size": 1,
         "limit": 1,
@@ -12621,12 +13181,16 @@
         "ability": {
             "name": "V2 Upgrade",
             "desc": "Upgrades Drop Pod to V2<br>Adds +1 Artifact",
+            "message": "You successfully perform the upgrades.",
             "planetEffects": [
                 {
-                    "type": "Upgrade"
+                    "type": "Upgrade",
+                    "new": "T.O. Drop Pod v2"
                 }
             ],
-            "message": "You successfully perform the upgrades."
+            "cost": {
+                "genes": "13"
+            }
         }
     },
     {
@@ -12638,7 +13202,21 @@
         "extract": false,
         "mp": 2,
         "ap": 2,
-        "bp": 20
+        "bp": 20,
+        "ability": {
+            "name": "V2 Upgrade",
+            "desc": "Upgrades Drop Pod to V3<br>Adds +1 Research +1 Influence Population +28%<br>Planet must have at least 7 Harvest Structures.<br>Costs 20 Evolution Genes",
+            "message": "You successfully perform the upgrades.",
+            "planetEffects": [
+                {
+                    "type": "Upgrade",
+                    "new": "T.O. Drop Pod v3"
+                }
+            ],
+            "cost": {
+                "genes": "20"
+            }
+        }
     },
     {
         "name": "T.O. Drop Pod v3",
@@ -12793,5 +13371,668 @@
         "ip": 1,
         "ips": 320,
         "bp": 35
+    },
+    {
+        "name": "Fracture Rig",
+        "size": 1,
+        "limit": 1,
+        "limited": false,
+        "extract": false,
+        "bmp": 4
+    },
+    {
+        "name": "Xenolith Shrine",
+        "size": 1,
+        "limit": 1,
+        "limited": false,
+        "extract": false,
+        "bap": 2,
+        "bip": 1
+    },
+    {
+        "name": "Lost Ossuary (VT)",
+        "base": "Lost Ossuary",
+        "size": 1,
+        "limit": 1,
+        "limited": false,
+        "extract": false,
+        "mp": 1,
+        "ap": 2,
+        "bap": 2,
+        "d": 100
+    },
+    {
+        "name": "Lost Ossuary (T)",
+        "base": "Lost Ossuary",
+        "size": 1,
+        "limit": 1,
+        "limited": false,
+        "extract": false,
+        "mp": 1,
+        "ap": 2,
+        "bap": 2,
+        "d": 200
+    },
+    {
+        "name": "Lost Ossuary (VS)",
+        "base": "Lost Ossuary",
+        "size": 1,
+        "limit": 1,
+        "limited": false,
+        "extract": false,
+        "mp": 1,
+        "ap": 2,
+        "bap": 2,
+        "d": 300
+    },
+    {
+        "name": "Lost Ossuary (S)",
+        "base": "Lost Ossuary",
+        "size": 1,
+        "limit": 1,
+        "limited": false,
+        "extract": false,
+        "mp": 1,
+        "ap": 2,
+        "bap": 2,
+        "d": 400
+    },
+    {
+        "name": "Lost Ossuary (A)",
+        "base": "Lost Ossuary",
+        "size": 1,
+        "limit": 1,
+        "limited": false,
+        "extract": false,
+        "mp": 1,
+        "ap": 2,
+        "bap": 2,
+        "d": 500
+    },
+    {
+        "name": "Lost Ossuary (L)",
+        "base": "Lost Ossuary",
+        "size": 1,
+        "limit": 1,
+        "limited": false,
+        "extract": false,
+        "mp": 1,
+        "ap": 2,
+        "bap": 2,
+        "d": 600
+    },
+    {
+        "name": "Lost Ossuary (VL)",
+        "base": "Lost Ossuary",
+        "size": 1,
+        "limit": 1,
+        "limited": false,
+        "extract": false,
+        "mp": 1,
+        "ap": 2,
+        "bap": 2,
+        "d": 700
+    },
+    {
+        "name": "Lost Ossuary (M)",
+        "base": "Lost Ossuary",
+        "size": 1,
+        "limit": 1,
+        "limited": false,
+        "extract": false,
+        "mp": 1,
+        "ap": 2,
+        "bap": 2,
+        "d": 800
+    },
+    {
+        "name": "Lost Ossuary (VM)",
+        "base": "Lost Ossuary",
+        "size": 1,
+        "limit": 1,
+        "limited": false,
+        "extract": false,
+        "mp": 1,
+        "ap": 2,
+        "bap": 2,
+        "d": 900
+    },
+    {
+        "name": "Lost Ossuary (C)",
+        "base": "Lost Ossuary",
+        "size": 1,
+        "limit": 1,
+        "limited": false,
+        "extract": false,
+        "mp": 1,
+        "ap": 2,
+        "bap": 2,
+        "d": 1000
+    },
+    {
+        "name": "Lost Ossuary (MC)",
+        "base": "Lost Ossuary",
+        "size": 1,
+        "limit": 1,
+        "limited": false,
+        "extract": false,
+        "mp": 1,
+        "ap": 2,
+        "bap": 2,
+        "d": 1100
+    },
+    {
+        "name": "Verdant Terrance",
+        "size": 1,
+        "limit": 1,
+        "limited": false,
+        "extract": false,
+        "bmp": 1,
+        "ap": 1,
+        "bap": 1,
+        "rp": 2,
+        "brp": 1,
+        "bip": 1,
+        "bp": 20
+    },
+    {
+        "name": "Psi-Resonance Lab",
+        "size": 1,
+        "limit": 1,
+        "limited": false,
+        "extract": false,
+        "brp": 3,
+        "ip": 1
+    },
+    {
+        "name": "Ferrocore Spire",
+        "size": 1,
+        "limit": 1,
+        "limited": false,
+        "extract": false,
+        "bmp": 1,
+        "bap": 1,
+        "brp": 1,
+        "bip": 1
+    },
+    {
+        "name": "Magma Siphon (VT)",
+        "base": "Magma Siphon",
+        "size": 1,
+        "limit": 1,
+        "limited": false,
+        "extract": false,
+        "mp": 3,
+        "bmp": 3,
+        "ap": 1,
+        "at": 100
+    },
+    {
+        "name": "Magma Siphon (T)",
+        "base": "Magma Siphon",
+        "size": 1,
+        "limit": 1,
+        "limited": false,
+        "extract": false,
+        "mp": 3,
+        "bmp": 3,
+        "ap": 1,
+        "at": 200
+    },
+    {
+        "name": "Magma Siphon (VS)",
+        "base": "Magma Siphon",
+        "size": 1,
+        "limit": 1,
+        "limited": false,
+        "extract": false,
+        "mp": 3,
+        "bmp": 3,
+        "ap": 1,
+        "at": 300
+    },
+    {
+        "name": "Magma Siphon (S)",
+        "base": "Magma Siphon",
+        "size": 1,
+        "limit": 1,
+        "limited": false,
+        "extract": false,
+        "mp": 3,
+        "bmp": 3,
+        "ap": 1,
+        "at": 400
+    },
+    {
+        "name": "Magma Siphon (A)",
+        "base": "Magma Siphon",
+        "size": 1,
+        "limit": 1,
+        "limited": false,
+        "extract": false,
+        "mp": 3,
+        "bmp": 3,
+        "ap": 1,
+        "at": 500
+    },
+    {
+        "name": "Magma Siphon (L)",
+        "base": "Magma Siphon",
+        "size": 1,
+        "limit": 1,
+        "limited": false,
+        "extract": false,
+        "mp": 3,
+        "bmp": 3,
+        "ap": 1,
+        "at": 600
+    },
+    {
+        "name": "Magma Siphon (VL)",
+        "base": "Magma Siphon",
+        "size": 1,
+        "limit": 1,
+        "limited": false,
+        "extract": false,
+        "mp": 3,
+        "bmp": 3,
+        "ap": 1,
+        "at": 700
+    },
+    {
+        "name": "Magma Siphon (M)",
+        "base": "Magma Siphon",
+        "size": 1,
+        "limit": 1,
+        "limited": false,
+        "extract": false,
+        "mp": 3,
+        "bmp": 3,
+        "ap": 1,
+        "at": 800
+    },
+    {
+        "name": "Magma Siphon (VM)",
+        "base": "Magma Siphon",
+        "size": 1,
+        "limit": 1,
+        "limited": false,
+        "extract": false,
+        "mp": 3,
+        "bmp": 3,
+        "ap": 1,
+        "at": 900
+    },
+    {
+        "name": "Magma Siphon (C)",
+        "base": "Magma Siphon",
+        "size": 1,
+        "limit": 1,
+        "limited": false,
+        "extract": false,
+        "mp": 3,
+        "bmp": 3,
+        "ap": 1,
+        "at": 1000
+    },
+    {
+        "name": "Magma Siphon (MC)",
+        "base": "Magma Siphon",
+        "size": 1,
+        "limit": 1,
+        "limited": false,
+        "extract": false,
+        "mp": 3,
+        "bmp": 3,
+        "ap": 1,
+        "at": 1100
+    },
+    {
+        "name": "Aerostat Observatory (VT)",
+        "base": "Aerostat Observatory",
+        "size": 1,
+        "limit": 1,
+        "limited": false,
+        "extract": false,
+        "ap": 1,
+        "rp": 3,
+        "brp": 3,
+        "c": 40
+    },
+    {
+        "name": "Aerostat Observatory (T)",
+        "base": "Aerostat Observatory",
+        "size": 1,
+        "limit": 1,
+        "limited": false,
+        "extract": false,
+        "ap": 1,
+        "rp": 3,
+        "brp": 3,
+        "c": 80
+    },
+    {
+        "name": "Aerostat Observatory (VS)",
+        "base": "Aerostat Observatory",
+        "size": 1,
+        "limit": 1,
+        "limited": false,
+        "extract": false,
+        "ap": 1,
+        "rp": 3,
+        "brp": 3,
+        "c": 120
+    },
+    {
+        "name": "Aerostat Observatory (S)",
+        "base": "Aerostat Observatory",
+        "size": 1,
+        "limit": 1,
+        "limited": false,
+        "extract": false,
+        "ap": 1,
+        "rp": 3,
+        "brp": 3,
+        "c": 160
+    },
+    {
+        "name": "Aerostat Observatory (A)",
+        "base": "Aerostat Observatory",
+        "size": 1,
+        "limit": 1,
+        "limited": false,
+        "extract": false,
+        "ap": 1,
+        "rp": 3,
+        "brp": 3,
+        "c": 200
+    },
+    {
+        "name": "Aerostat Observatory (L)",
+        "base": "Aerostat Observatory",
+        "size": 1,
+        "limit": 1,
+        "limited": false,
+        "extract": false,
+        "ap": 1,
+        "rp": 3,
+        "brp": 3,
+        "c": 240
+    },
+    {
+        "name": "Aerostat Observatory (VL)",
+        "base": "Aerostat Observatory",
+        "size": 1,
+        "limit": 1,
+        "limited": false,
+        "extract": false,
+        "ap": 1,
+        "rp": 3,
+        "brp": 3,
+        "c": 280
+    },
+    {
+        "name": "Aerostat Observatory (M)",
+        "base": "Aerostat Observatory",
+        "size": 1,
+        "limit": 1,
+        "limited": false,
+        "extract": false,
+        "ap": 1,
+        "rp": 3,
+        "brp": 3,
+        "c": 320
+    },
+    {
+        "name": "Aerostat Observatory (VM)",
+        "base": "Aerostat Observatory",
+        "size": 1,
+        "limit": 1,
+        "limited": false,
+        "extract": false,
+        "ap": 1,
+        "rp": 3,
+        "brp": 3,
+        "c": 360
+    },
+    {
+        "name": "Aerostat Observatory (C)",
+        "base": "Aerostat Observatory",
+        "size": 1,
+        "limit": 1,
+        "limited": false,
+        "extract": false,
+        "ap": 1,
+        "rp": 3,
+        "brp": 3,
+        "c": 400
+    },
+    {
+        "name": "Aerostat Observatory (MC)",
+        "base": "Aerostat Observatory",
+        "size": 1,
+        "limit": 1,
+        "limited": false,
+        "extract": false,
+        "ap": 1,
+        "rp": 3,
+        "brp": 3,
+        "c": 440
+    },
+    {
+        "name": "Scruuge Hideaway",
+        "size": 1,
+        "limit": 1,
+        "limited": false,
+        "extract": false,
+        "ap": 2,
+        "rp": 1,
+        "c": 200,
+        "ic": 1,
+        "ability": {
+            "name": "V2 Upgrade",
+            "desc": "Upgrades the Hideaway to v2. Adds +1 Artifact +1 Research +200 Cloak +1 hr Invade Timer. Planet must have 6+ distinct Scruuge structures. Costs 1225 Complex Tech Parts and 42% Energy",
+            "planetEffects": [
+                {
+                    "type": "Upgrade",
+                    "new": "Scruuge Hideaway v2"
+                }
+            ],
+            "cost": {
+                "ctp": "1225",
+                "energy": "42%"
+            },
+            "restrictions": [
+                {
+                    "type": "Existing Structures",
+                    "tags": [
+                        "Scruuge"
+                    ],
+                    "min": "6"
+                }
+            ],
+            "message": "You successfully perform the upgrades."
+        }
+    },
+    {
+        "name": "Scruuge Hideaway v2",
+        "base": "Scruuge Hideaway",
+        "size": 1,
+        "limit": 1,
+        "limited": false,
+        "extract": false,
+        "ap": 3,
+        "rp": 2,
+        "c": 400,
+        "ic": 2,
+        "ability": {
+            "name": "V3 Upgrade",
+            "desc": "Upgrades the Hideaway to v3. Adds +2 Research +200 Cloak +1 hr Invade Timer. Planet must have 8+ distinct Scruuge structures. Costs 2450 Complex Tech Parts and 66% Energy",
+            "planetEffects": [
+                {
+                    "type": "Upgrade",
+                    "new": "Scruuge Hideaway v3"
+                }
+            ],
+            "cost": {
+                "ctp": "2450",
+                "energy": "66%"
+            },
+            "restrictions": [
+                {
+                    "type": "Existing Structures",
+                    "tags": [
+                        "Scruuge"
+                    ],
+                    "min": "8"
+                }
+            ],
+            "message": "You successfully perform the upgrades."
+        }
+    },
+    {
+        "name": "Scruuge Hideaway v3",
+        "base": "Scruuge Hideaway",
+        "size": 1,
+        "limit": 1,
+        "limited": false,
+        "extract": false,
+        "ap": 3,
+        "rp": 4,
+        "c": 600,
+        "ic": 3
+    },
+    {
+        "name": "Scruuge Hideaway v4",
+        "base": "Scruuge Hideaway",
+        "size": 1,
+        "limit": 1,
+        "limited": false,
+        "extract": false,
+        "ap": 4,
+        "bap": 3,
+        "rp": 5,
+        "c": 800,
+        "ic": 4
+    },
+    {
+        "name": "Krambix's Strongroom",
+        "size": 1,
+        "limit": 1,
+        "limited": false,
+        "extract": false,
+        "mp": 2,
+        "mps": 600,
+        "ap": 3,
+        "aps": 600
+    },
+    {
+        "name": "Scruuge Vivisectory",
+        "size": 1,
+        "limit": 1,
+        "limited": false,
+        "extract": false,
+        "ap": 2,
+        "rp": 3,
+        "ip": 1,
+        "c": 400,
+        "ability": {
+            "name": "Extract Genes",
+            "desc": "Generates 1 Evolution Gene for each other distinct Scruuge structure on the planet",
+            "playerEffects": [
+                {
+                    "type": "Grant Genes",
+                    "min": "0",
+                    "max": "20",
+                    "scaleFactor": {
+                        "type": "Existing Structures",
+                        "tags": [
+                            "Scruuge"
+                        ]
+                    }
+                }
+            ],
+            "cost": {
+                "energy": "3,300"
+            }
+        }
+    },
+    {
+        "name": "Scruuge Rostrum",
+        "size": 1,
+        "limit": 1,
+        "limited": false,
+        "extract": false,
+        "mp": 3,
+        "rp": 3,
+        "ip": 1,
+        "ips": 180
+    },
+    {
+        "name": "Scruuge Sanctum of Greed",
+        "size": 3,
+        "limit": 1,
+        "limited": false,
+        "extract": false,
+        "mp": 7,
+        "bmp": 2,
+        "ap": 4,
+        "bap": 2,
+        "brp": 2,
+        "ip": 2,
+        "bip": 2,
+        "bc": 15
+    },
+    {
+        "name": "Noetic Conservatory",
+        "size": 1,
+        "limit": 1,
+        "limited": false,
+        "extract": false,
+        "rp": 3,
+        "brp": 4
+    },
+    {
+        "name": "Arcology Forum",
+        "size": 1,
+        "limit": 1,
+        "limited": false,
+        "extract": false,
+        "ap": 1,
+        "bip": 2
+    },
+    {
+        "name": "Verdant Terrace",
+        "size": 1,
+        "limit": 1,
+        "limited": false,
+        "extract": false,
+        "bmp": 1,
+        "ap": 1,
+        "bap": 1,
+        "rp": 2,
+        "brp": 1,
+        "bip": 1,
+        "bp": 20
+    },
+    {
+        "name": "Scruuge Impound Yard",
+        "size": 0,
+        "limit": 1,
+        "limited": false,
+        "extract": false,
+        "ap": 2,
+        "bap": 2,
+        "aps": 1100,
+        "ip": 1
+    },
+    {
+        "name": "Adumbrate Athenaeum",
+        "size": 1,
+        "limit": 1,
+        "limited": false,
+        "extract": false,
+        "ap": 2,
+        "brp": 4
     }
 ]

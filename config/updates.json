@@ -2221,5 +2221,141 @@
         "date": "4 Nov 2026",
         "type": "Maintenance",
         "desc": "Fixed an issue with 'Habitat Claims' incorrectly drawing boundaries for the Terran Outsiders."
+    },
+    {
+        "date": "5 Nov 2026",
+        "type": "Initiative",
+        "desc": "Darmos Galactic Host - Winner: Tross Quadrant: Increases production by 1% for races in the Tross Quadrant"
+    },
+    {
+        "date": "5 Nov 26",
+        "type": "Tweak",
+        "desc": "Market 'Buy' buttons for ship items now warn when you already have the limit installed and/or in cargo already."
+    },
+    {
+        "date": "12 Nov 26",
+        "type": "Initiative",
+        "desc": "Sentinel Grid Expansion - Winner: Sentinel Policy Calibrations: Increases Enemy Player rank range by 5%"
+    },
+    {
+        "date": "18 Nov 26",
+        "type": "Initiative",
+        "desc": "Spacedock Union Revolt - Winner: Increase Worker Compensation: Increases Invasion Costs by 4%, but decreases Upkeep Costs by 8%"
+    },
+    {
+        "date": "24 Nov 26",
+        "type": "Initiative",
+        "desc": "Chancellor Election - Winner: Viceroy Krynn: Decreases ship upkeep by 13%, but also reduces cargo space by 15%"
+    },
+    {
+        "date": "26 Nov 26",
+        "type": "Initiative",
+        "desc": "Alarri Forgeworks Improvements - Winner: Aeon Spire: Temporarily Unlocks 'Aeon Spire Upgrade' design in the Aeon Market, but reduces mining production by 8%"
+    },
+    {
+        "date": "29 Nov 26",
+        "type": "Initiative",
+        "desc": "Haelon Piracy - Winner: Increase Empyreal Funding: increases damage cap against non-player enemies by 15% (for races near the core)"
+    },
+    {
+        "date": "29 Nov 26",
+        "type": "Initiative",
+        "desc": "Galakis Trading Guilds - Winner: Foundry Guild: Increases production by 2% for Foundry Guild professions"
+    },
+    {
+        "date": "4 Dec 26",
+        "type": "Initiative",
+        "desc": "Temporal Stream - Winner: Scatter the Timestream: Decreases cooldowns for all Seasonal Minigames by 20%"
+    },
+    {
+        "date": "8 Dec 26",
+        "type": "Maintenance",
+        "desc": "Research and Mineral daily rewards now include all of your flat production bonuses (such as Legion Ascendancies), matching your regular hourly production."
+    },
+    {
+        "date": "8 Dec 26",
+        "type": "Cosmetic",
+        "desc": "Planet structures that can be recovered or upgraded can now also be demolished. Tap the arrow next to Recover or Upgrade to see the other actions for that structure."
+    },
+    {
+        "date": "11 Dec 26",
+        "type": "Cosmetic",
+        "desc": "Structure info now includes relevant special type tags, such as seasonal, Neutronium, Vearon, etc."
+    },
+    {
+        "date": "11 Dec 26",
+        "type": "Cosmetic",
+        "desc": "Structures in a planet's structures tab can now be clicked for their full details and abilities."
+    },
+    {
+        "date": "12 Dec 26",
+        "type": "Event",
+        "desc": "The Scruuge event - started"
+    },
+    {
+        "date": "12 Dec 26",
+        "type": "Cosmetic",
+        "desc": "Enemy Alerts has been reorganised, and now shows where the top damagers stand",
+        "detail": "The Enemy Alerts window now sorts and shows enemies by your reward status:<br>• Enemies that still need you are listed at the top; those already settled for you (your reward is guaranteed, or the top damagers are already decided) are listed below<br>• Each enemy shows its top damagers as a bar of pips, one for each reward, filling as each player closes in on a guaranteed reward<br>• Your pip glows, and turns green once your reward is guaranteed<br>• Tap the info icon by the title for the full guide"
+    },
+    {
+        "date": "15 Dec 26",
+        "type": "Maintenance",
+        "desc": "Opening a dialog while scrolled down the page no longer jumps the page back to the top."
+    },
+    {
+        "date": "16 Dec 26",
+        "type": "Initiative",
+        "desc": "Sentinel Grid Expansion - Winner: Sentinel Policy Calibrations: Increases Enemy Player rank range by 5%"
+    },
+    {
+        "date": "16 Dec 26",
+        "type": "Maintenance",
+        "desc": "Ability buttons now show everything the ability costs to use (energy, influence, Evolution Genes and materials), for player, module and planet abilities."
+    },
+    {
+        "date": "17 Dec 26",
+        "type": "Cosmetic",
+        "desc": "Several legion dialogs have been updated with the newer tab and button styles."
+    },
+    {
+        "date": "18 Dec 26",
+        "type": "Cosmetic",
+        "desc": "The Galactic Trading Center, planets, players, bases, and NPCs have been updated with the newer tab styles and info displays. Visible modules within a player's ship tab (and also for enemy bases) are now clickable for full details."
+    },
+    {
+        "date": "18 Dec 26",
+        "type": "Feature",
+        "desc": "Council Challenges added to the Galactic Council: spend Influence to receive a random challenge from the council, and complete it before it expires to earn Council Badges. Badges can be spent in the new Council Market."
+    },
+    {
+        "date": "19 Dec 26",
+        "type": "Initiative",
+        "desc": "Chancellor Election - Winner: Warlord Krassak: Expands all enemy rank ranges by 10%"
+    },
+    {
+        "date": "19 Dec 26",
+        "type": "Initiative",
+        "desc": "The Nythic Breach - Winner: Close the Breach: Increases all Influence Production by 6%, but decreases Max Energy by 5%"
+    },
+    {
+        "date": "21 Dec 26",
+        "type": "Cosmetic",
+        "desc": "Settings: Display options moved to a separate tab, and a Full Width Windows option added for mobile screens."
+    },
+    {
+        "date": "21 Dec 26",
+        "type": "Cosmetic",
+        "desc": "Rank Range and Battle Slots info added to Battle Tab, and include relevant bonuses."
+    },
+    {
+        "date": "21 Dec 26",
+        "type": "Feature",
+        "desc": "Artifact Quick Use: click your ship icon in the battle summary after an attack to use common artifacts and loadouts during combat."
+    },
+    {
+        "date": "21 Dec 26",
+        "type": "Cosmetic",
+        "desc": "Updated battle summary display. Disable Rewards are now clickable and contain full details. XP gains now also show a small progress bar underneath. Attack/Defense appears in the summary below other stats."
     }
 ]

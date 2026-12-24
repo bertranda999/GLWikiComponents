@@ -1,56 +1,67 @@
 [
     {
         "name": "Very Tiny",
+        "shortName": "VT",
         "defaultSpace": "23",
         "defaultPop": "20"
     },
     {
         "name": "Tiny",
+        "shortName": "T",
         "defaultSpace": "27",
         "defaultPop": "40"
     },
     {
         "name": "Very Small",
+        "shortName": "VS",
         "defaultSpace": "33",
         "defaultPop": "60"
     },
     {
         "name": "Small",
+        "shortName": "S",
         "defaultSpace": "39",
         "defaultPop": "80"
     },
     {
         "name": "Average",
+        "shortName": "A",
         "defaultSpace": "45",
         "defaultPop": "100"
     },
     {
         "name": "Large",
+        "shortName": "L",
         "defaultSpace": "51",
         "defaultPop": "120"
     },
     {
         "name": "Very Large",
+        "shortName": "VL",
         "defaultSpace": "57",
         "defaultPop": "140"
     },
     {
         "name": "Massive",
+        "shortName": "M",
         "defaultSpace": "63",
         "defaultPop": "160"
     },
     {
         "name": "Very Massive",
+        "shortName": "VM",
         "defaultSpace": "69",
         "defaultPop": "180"
     },
     {
         "name": "Colossal",
+        "shortName": "C",
         "defaultSpace": "75",
         "defaultPop": "200"
     },
     {
         "name": "Mega Colossal",
+        "shortName": "MC",
         "defaultSpace": "81",
         "defaultPop": "220"
     }

@@ -197,8 +197,8 @@ print(infRaw * infBonus * 2 * 1.5 * 1.26 * 1.06 * 1.04 * 1.07 * 1.01 * 1.02 * 1.
 wBasicBuffs = totalUbuffed * 1.3 * 1.2 * 1.05 * 1.04 * 1.08 * 1.06 * 1.2 * 1.2 * 1.25 * 1.02 * 1.01 * 1.04 * 1.3
 print(f"Basic temp buffs: {wBasicBuffs}")
 
-#                           suite, lepus, farselle, moons, scruuge, scrapyard, q-pedd docking, excavator, neuralese, shimmering, sentiox, chuhn prestige, tricennium, talth, well, alarri
-specialBuffs = wBasicBuffs * 1.06 * 1.4 * 1.1 *     1.18 * 1.2 *     1.02 *       1.05 *         1.1 *     1.05 *      1.05 *     1.11 *      1.04 *        1.09 *    1.03 * 1.01 * 1.1
+#                           suite, lepus, farselle, moons, scruuge, scrapyard, q-pedd docking,  sentiox,  tricennium, excavator
+specialBuffs = wBasicBuffs * 1.06 * 1.4 * 1.1 *     1.18 * 1.2 *     1.04 *       1.05 *           1.11 *        1.09 *1.1
 print(f"Special buffs: {specialBuffs}")
 #for struct in orderedStructs:
  #   print(f"{struct['name']}")

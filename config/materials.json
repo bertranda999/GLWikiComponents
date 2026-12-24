@@ -110,5 +110,11 @@
     {
         "name": "Galaxy Points",
         "icon": "icons/galaxypoints.png"
+    },
+    {
+        "name": "Council Badges",
+        "icon": "icons/special/badge-c.png",
+        "desc": "Badges awarded for Civic Engagement",
+        "space": "11"
     }
 ]

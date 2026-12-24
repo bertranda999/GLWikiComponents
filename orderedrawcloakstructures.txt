@@ -45,7 +45,9 @@ Hyperluminal Sat-Grid Mesh: 800.0
 Scruuge Calibration Plant (Upgraded): 800.0
 Corrupted Portal II: 800.0
 Dark Supercollider: 800.0
+Scruuge Hideaway v4: 800.0
 T.O. Harvest Vault XV: 750.0
+Scruuge Hoarding Vault XVI: 750.0
 Q-Pedd Science Station 15.0: 700.0
 Supel ChromaVault 2.0: 700.0
 Vault of Gaia (Doubled): 700.0
@@ -70,6 +72,7 @@ Silthion T-Plasma Vesicle II: 600.0
 Nexus Recon Spy-Hub: 600.0
 Q-Pedd Science Station 14.0: 600.0
 Dark Void Beacon: 600.0
+Scruuge Hideaway v3: 600.0
 SubVoid Darkdrone D: 555.5
 Vaash Drone Tower: 555.0
 Atrium of Secrets: 550.0
@@ -79,6 +82,7 @@ Miser's Gift-Bunker: 550.0
 B'elna's Altar (Upgraded): 500.0
 Elios Corethune Shell v2: 460.0
 Biosphere Gyre v4: 440.0
+Aerostat Observatory (MC): 440.0
 Supel Comm Tower: 420.0
 Obscura Lab: 420.0
 T.O. Genesis Loom: 411.0
@@ -103,8 +107,12 @@ Scruuge Calibration Chamber (Upgraded): 400.0
 Archotage Transmitter - Upgraded: 400.0
 Morphogenic Shift-Gate (2): 400.0
 Morphogenic Shift-Gate (3): 400.0
+Aerostat Observatory (C): 400.0
+Scruuge Hideaway v2: 400.0
+Scruuge Vivisectory: 400.0
 Temple of Radiance: 388.5
 Gene-Root Pavilion: 385.0
+Aerostat Observatory (VM): 360.0
 Alarri Comm Tower - P3: 350.0
 Streveldan Autoform Habitat A: 350.0
 Streveldan Autoform Habitat B: 350.0
@@ -112,6 +120,7 @@ Vault of Gaia: 350.0
 Bane Nether-Seal (5): 333.0
 Bane Hex-Loom: 333.0
 Bane Hex-Loom v2: 333.0
+Aerostat Observatory (M): 320.0
 Elios Corethune Shell: 310.0
 Xiphos Heist Outpost (9,000): 303.0
 Xiphos Heist Outpost (10,000): 303.0
@@ -130,12 +139,14 @@ Nexus Spy Fortress: 300.0
 Dark Null Beacon: 300.0
 Silthion T-Plasma Vesicle: 300.0
 Morphogenic Shift-Gate: 300.0
+Aerostat Observatory (VL): 280.0
 SubVoid Darkdrone F: 277.5
 Krionite Absorption Net: 275.0
 Streveldan Convocation Nexus: 266.6666666666667
 Supel Interphase Portal: 266.6666666666667
 B'elna's Altar: 250.0
 Resonance Inhibitor: 250.0
+Aerostat Observatory (L): 240.0
 Cursed Bazaar: 222.0
 Hyperprism Chamber: 202.0
 Alarri Comm Tower - P2: 200.0
@@ -155,9 +166,12 @@ Scruuge Calibration Chamber: 200.0
 Archotage Transmitter: 200.0
 Isolation Bureau (Doubled): 200.0
 Klorvis Shroud Generator: 200.0
+Aerostat Observatory (A): 200.0
+Scruuge Hideaway: 200.0
 Aeon Tower: 183.33333333333334
 Aeon Spire: 183.33333333333334
 Bane Nether-Seal (4): 166.5
+Aerostat Observatory (S): 160.0
 Litheor Deep-Phase Probe: 150.0
 Ergosphere Filter: 150.0
 Nexus Command Center: 150.0
@@ -167,6 +181,7 @@ Quantum Accelerator (R) 100%: 150.0
 Dark Anti-Beacon: 150.0
 Silthion Gas Vesicle: 150.0
 Sha'jha Uplink: 120.0
+Aerostat Observatory (VS): 120.0
 Inverse-Flux Satellites: 114.28571428571429
 Quantum Accelerator (M) 50%: 112.5
 Quantum Accelerator (A) 50%: 112.5
@@ -188,6 +203,7 @@ Polaron Emitter (Upgraded): 100.0
 Dark Pylon Shifter: 90.0
 Anti-Tachyon Satellites: 83.33333333333333
 Bane Nether-Seal (2): 83.25
+Aerostat Observatory (T): 80.0
 Prejor Beacon Jammer: 75.0
 Modified Grid-Pylon: 75.0
 Counter-Intelligence Nexus: 75.0
@@ -199,6 +215,7 @@ SubVoid Darkdrone G: 55.5
 Cloaking Satellites: 50.0
 Permafrost Sub-Network: 50.0
 Spy Uplink: 40.0
+Aerostat Observatory (VT): 40.0
 Stealth Satellites: 37.5
 Anti-Resistance Base: 33.333333333333336
 RSL Data Uplink: 33.333333333333336

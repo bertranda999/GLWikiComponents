@@ -271,5 +271,95 @@
     {
         "name": "T.O. Blighted Thresher",
         "desc": "A strange, corrupted Harvester that appears to be following a different course than the others..."
+    },
+    {
+        "name": "Vault-KR7, Scruuge Depository",
+        "abilities": [
+            {
+                "name": "Permafrost-Seal",
+                "effect": "Repair",
+                "part": "Frost Generator",
+                "desc": "Sometimes engages its Permafrost-Seal for 20 seconds. Attacks during the seal repair the vault."
+            },
+            {
+                "name": "Neural Resistant Hull",
+                "effect": "IMI Immune",
+                "desc": "Immune to Improved Mind Influence"
+            }
+        ],
+        "behaviors": [
+            {
+                "name": "Tamper Resistant",
+                "type": "Increase Defense",
+                "desc": "Decreases with artifacts and abilities used on it<br>Falls away after 15 minutes without use."
+            }
+        ],
+        "defense": "27,000",
+        "attack": "18,000",
+        "cloak": "1,000",
+        "hull": "400,000",
+        "parts": [
+            {
+                "name": "Frost Generator",
+                "hull": "130,000"
+            }
+        ],
+        "type": "Elite 4",
+        "faction": "The Scruuge",
+        "rarity": "Uncommon",
+        "class": "Vault",
+        "transition": "Krambix, Scruuge Collector",
+        "img": "scrvault1.png"
+    },
+    {
+        "name": "Krambix, Scruuge Collector",
+        "img": "scrkrambix1.png",
+        "attackCost": "10",
+        "rank": "800",
+        "class": "Collector",
+        "type": "Elite 4",
+        "rarity": "Special",
+        "faction": "The Scruuge",
+        "attack": "60,000",
+        "defense": "50,000",
+        "cloak": "1,000",
+        "abilities": [
+            {
+                "name": "Collector's Grip",
+                "effect": "% Damage",
+                "desc": "Will sometimes strike with its Collector's Grip,<br>dealing massive damage to your ship"
+            },
+            {
+                "name": "Neural Resistant Hull",
+                "effect": "IMI Immune",
+                "desc": "Immune to Improved Mind Influence"
+            }
+        ],
+        "behaviors": [
+            {
+                "name": "Provoked",
+                "effect": "Increase Ability Frequency",
+                "desc": "Increases with attacks on it<br>Falls away after 5 minutes without attacks."
+            }
+        ],
+        "hull": "350,000",
+        "shield": "150,000",
+        "duration": "3 hours",
+        "minRank": "700",
+        "maxRank": "30,000",
+        "rewards": [
+            {
+                "xp": "43",
+                "artifacts": {
+                    "Krambix's Collection Quota": "1"
+                }
+            },
+            {
+                "xp": "43",
+                "artifacts": {
+                    "Krambix's Strongroom": "1"
+                }
+            }
+        ]
     }
 ]

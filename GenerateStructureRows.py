@@ -527,6 +527,7 @@ structures: list[Structure] = [
     Structure("Scruuge Keystone", 1, 1, False, False, "V", mp=6, ap=4, rp=10, atp=50, acq=scanning("Scruuge (seasonal event)"), formDescription="Upgrade with [[Scruuge Keystone V Upgrade]]:"),
     Structure("Scruuge Keystone", 1, 1, False, False, "VI", mp=8, ap=5, rp=12, atp=60, acq=scanning("Scruuge (seasonal event)"), formDescription="Upgrade with [[Scruuge Keystone VI Upgrade]]:"),
     Structure("Scruuge Keystone", 1, 1, False, False, "VII", mp=10, ap=6, rp=14, atp=70, acq=scanning("Scruuge (seasonal event)"), formDescription="Upgrade with [[Scruuge Keystone VII Upgrade]]:"),
+    Structure("Scruuge Keystone", 1, 1, False, False, "VIII", mp=12, ap=7, rp=16, atp=80),
     Structure("Gene-Root Pavilion", 2, 2, False, False, ap=1, rp=3, ip=1, c=770, acq=scanning("Quilu Circle")),
     Structure("T.O. Capitol Dome", 2, 1, False, False, rp=2, ip=2, dp=20, acq=scanning("Terran Outsiders Perimeter")),
     Structure("T.O. Capitol Dome", 2, 1, False, False, "- Upgraded", rp=4, ip=3, dp=30, acq=scanning("Terran Outsiders Perimeter"), formDescription="Upgrade with [[Archotage Amplifier]]:"),
@@ -534,6 +535,7 @@ structures: list[Structure] = [
     Structure("Adumbrate Station", 1, 2, False, False, ap=1, rp=1, c=200, acq=baseCrate()),
     Structure("Adumbrate Station", 1, 2, False, False, "(Doubled)", ap=2, rp=2, c=400, acq="[[The Oruas Eye (ally)|Vision of Bounty]]", formDescription="Upgrade with [[Adumbrate Station Upgrade]]:"),
     Structure("Adumbrate Junction", 1, 2, False, False, ap=1, rp=3, cp=18, acq=baseCrate()),
+    Structure("Adumbrate Atehnaeum", 1, 1, False, False, ap=2, rpp=4),
     Structure("Farselle Paravault", 1, 1, False, False, mps=200, app=2, aps=200, rps=200, acq=baseCrate()),
     Structure("Uldri Spacial Folder", 1, 1, False, False, mp=1, ap=1, rp=2, c=300, acq=market(ULDRI_MARKET)),
     Structure("Uldri Crystal Field", 1, 1, False, False, mpp=5, app=5, rpp=5, ipp=5, d=1000, acq=market(ULDRI_MARKET)),
@@ -771,6 +773,7 @@ structures: list[Structure] = [
     Structure("Scruuge Hoarding Vault", 2, 2, False, False, "XIII", ap=6, aps=16000, acq=market(GP_MARKET), nameNotes=[UNOBTAINABLE_NOTE]),
     Structure("Scruuge Hoarding Vault", 2, 2, False, False, "XIV", ap=7, aps=17000, c=1100, acq=market(GP_MARKET), nameNotes=[UNOBTAINABLE_NOTE]),
     Structure("Scruuge Hoarding Vault", 2, 2, False, False, "XV", ap=7, aps=18000, c=1300, acq=market(GP_MARKET), nameNotes=[UNOBTAINABLE_NOTE]),
+    Structure("Scruuge Hoarding Vault", 2, 2, False, False, "XVI", ap=8, aps=19000, c=1500, acq=market(GP_MARKET), nameNotes=[UNOBTAINABLE_NOTE]),
     Structure("Scruuge Plunderhaven", 2, 2, False, False, ap=6, ip=1, cp=22),
     Structure("Scruuge Toll-Station", 0, 1, False, False, mp=1, mpp=1, app=1, rpp=1, ip=1, ipp=1),
     Structure("Scruuge Toll-Station", 0, 1, False, False, "v2", mp=1, mpp=1, ap=2, app=1, rpp=1, ip=1, ipp=1),
@@ -1168,6 +1171,7 @@ structures: list[Structure] = [
     Structure("Hornulox Symbiont", 1, 1, False, False, "(Average 4)", rp=4, ip=1),
     Structure("Hornulox Symbiont", 1, 1, False, False, "(Large 1)", mp=1, rp=1),
     Structure("Grand Electorum", 2, 1, False, False, ap=1, rp=2, ip=3, ips=300),
+    Structure("Eternal Electorum", 2, 1, False, False, ap=2, rp=3, ip=4, ipp=2, ips=500),
     Structure("T.O. Drop Pod", 1, 1, False, False, mp=2, ap=1, pp=15),
     Structure("T.O. Drop Pod", 1, 1, False, False, "v2", mp=2, ap=2, pp=20),
     Structure("T.O. Drop Pod", 1, 1, False, False, "v3", mp=2, ap=2, rp=1, ip=1, pp=28),
@@ -1183,6 +1187,57 @@ structures: list[Structure] = [
     Structure("Sarkonis Blightpod", 1, 1, False, False, ap=2, rp=1, app=2, atp=30, pp=-80),
     Structure("T.O. Landfall Beacon", 0, 1, False, False, rp=3, rpp=3, rps=1100, ip=1, pp=24),
     Structure("Bexx Resort", 1, 1, False, False, ip=1, ips=320, pp=35),
+    Structure("Fracture Rig", 1, 1, False, False, mpp=4),
+    Structure("Xenolith Shrine", 1, 1, False, False, app=2, ipp=1),
+    Structure("Lost Ossuary", 1, 1, False, False, "(VT)", mp=1, ap=2, app=2, d=100),
+    Structure("Lost Ossuary", 1, 1, False, False, "(T)", mp=1, ap=2, app=2, d=200),
+    Structure("Lost Ossuary", 1, 1, False, False, "(VS)", mp=1, ap=2, app=2, d=300),
+    Structure("Lost Ossuary", 1, 1, False, False, "(S)", mp=1, ap=2, app=2, d=400),
+    Structure("Lost Ossuary", 1, 1, False, False, "(A)", mp=1, ap=2, app=2, d=500),
+    Structure("Lost Ossuary", 1, 1, False, False, "(L)", mp=1, ap=2, app=2, d=600),
+    Structure("Lost Ossuary", 1, 1, False, False, "(VL)", mp=1, ap=2, app=2, d=700),
+    Structure("Lost Ossuary", 1, 1, False, False, "(M)", mp=1, ap=2, app=2, d=800),
+    Structure("Lost Ossuary", 1, 1, False, False, "(VM)", mp=1, ap=2, app=2, d=900),
+    Structure("Lost Ossuary", 1, 1, False, False, "(C)", mp=1, ap=2, app=2, d=1000),
+    Structure("Lost Ossuary", 1, 1, False, False, "(MC)", mp=1, ap=2, app=2, d=1100),
+    Structure("Verdant Terrance", 1, 1, False, False, mpp=1, ap=1, app=1, rp=2, rpp=1, ipp=1, pp=20),
+    Structure("Psi-Resonance Lab", 1, 1, False, False, rpp=3, ip=1),
+    Structure("Ferrocore Spire", 1, 1, False, False, mpp=1, app=1, rpp=1, ipp=1),
+    Structure("Magma Siphon", 1, 1, False, False, "(VT)", mp=3, mpp=3, ap=1, at=100),
+    Structure("Magma Siphon", 1, 1, False, False, "(T)", mp=3, mpp=3, ap=1, at=200),
+    Structure("Magma Siphon", 1, 1, False, False, "(VS)", mp=3, mpp=3, ap=1, at=300),
+    Structure("Magma Siphon", 1, 1, False, False, "(S)", mp=3, mpp=3, ap=1, at=400),
+    Structure("Magma Siphon", 1, 1, False, False, "(A)", mp=3, mpp=3, ap=1, at=500),
+    Structure("Magma Siphon", 1, 1, False, False, "(L)", mp=3, mpp=3, ap=1, at=600),
+    Structure("Magma Siphon", 1, 1, False, False, "(VL)", mp=3, mpp=3, ap=1, at=700),
+    Structure("Magma Siphon", 1, 1, False, False, "(M)", mp=3, mpp=3, ap=1, at=800),
+    Structure("Magma Siphon", 1, 1, False, False, "(VM)", mp=3, mpp=3, ap=1, at=900),
+    Structure("Magma Siphon", 1, 1, False, False, "(C)", mp=3, mpp=3, ap=1, at=1000),
+    Structure("Magma Siphon", 1, 1, False, False, "(MC)", mp=3, mpp=3, ap=1, at=1100),
+    Structure("Aerostat Observatory", 1, 1, False, False, "(VT)", ap=1, rp=3, rpp=3, c=40),
+    Structure("Aerostat Observatory", 1, 1, False, False, "(T)", ap=1, rp=3, rpp=3, c=80),
+    Structure("Aerostat Observatory", 1, 1, False, False, "(VS)", ap=1, rp=3, rpp=3, c=120),
+    Structure("Aerostat Observatory", 1, 1, False, False, "(S)", ap=1, rp=3, rpp=3, c=160),
+    Structure("Aerostat Observatory", 1, 1, False, False, "(A)", ap=1, rp=3, rpp=3, c=200),
+    Structure("Aerostat Observatory", 1, 1, False, False, "(L)", ap=1, rp=3, rpp=3, c=240),
+    Structure("Aerostat Observatory", 1, 1, False, False, "(VL)", ap=1, rp=3, rpp=3, c=280),
+    Structure("Aerostat Observatory", 1, 1, False, False, "(M)", ap=1, rp=3, rpp=3, c=320),
+    Structure("Aerostat Observatory", 1, 1, False, False, "(VM)", ap=1, rp=3, rpp=3, c=360),
+    Structure("Aerostat Observatory", 1, 1, False, False, "(C)", ap=1, rp=3, rpp=3, c=400),
+    Structure("Aerostat Observatory", 1, 1, False, False, "(MC)", ap=1, rp=3, rpp=3, c=440),
+    Structure("Scruuge Hideaway", 1, 1, False, False, ap=2, rp=1, c=200, ic=1),
+    Structure("Scruuge Hideaway", 1, 1, False, False, "v2", ap=3, rp=2, c=400, ic=2),
+    Structure("Scruuge Hideaway", 1, 1, False, False, "v3", ap=3, rp=4, c=600, ic=3),
+    Structure("Scruuge Hideaway", 1, 1, False, False, "v4", ap=4, app=3, rp=5, c=800, ic=4),
+    Structure("Krambix's Strongroom", 1, 1, False, False, mp=2, mps=600, ap=3, aps=600),
+    Structure("Scruuge Vivisectory", 1, 1, False, False, ap=2, rp=3, ip=1, c=400),
+    Structure("Scruuge Rostrum", 1, 1, False, False, mp=3, rp=3, ip=1, ips=180),
+    Structure("Scruuge Sanctum of Greed", 3, 1, False, False, mp=7, mpp=2, ap=4, app=2, rpp=2, ip=2, ipp=2, cp=15),
+    Structure("Noetic Conservatory", 1, 1, False, False, rp=3, rpp=4),
+    Structure("Arcology Forum", 1, 1, False, False, ap=1, ipp=2),
+    Structure("Verdant Terrace", 1, 1, False, False, mpp=1, ap=1, app=1, rp=2, rpp=1, ipp=1, pp=20),
+    Structure("Scruuge Impound Yard", 0, 1, False, False, ap=2, app=2, aps=1100, ip=1),
+    Structure("Adumbrate Athenaeum", 1, 1, False, False, ap=2, rpp=4),
     ]
 
 def addAbility(structureName, ability):
@@ -1566,16 +1621,236 @@ addAbility("T.O. Colony Ark v3", {
 addAbility("T.O. Drop Pod", {
     "name":"V2 Upgrade",
     "desc":"Upgrades Drop Pod to V2<br>Adds +1 Artifact",
-    "planetEffects":[{"type":"Upgrade", }],
+    "message":"",
+    "planetEffects":[{"type":"Upgrade", "new":"T.O. Drop Pod v2"}],
+    "cost":{"genes":"13"},
+    "message":"You successfully perform the upgrades."
+})
+addAbility("T.O. Drop Pod v2", {
+    "name":"V2 Upgrade",
+    "desc":"Upgrades Drop Pod to V3<br>Adds +1 Research +1 Influence Population +28%<br>Planet must have at least 7 Harvest Structures.<br>Costs 20 Evolution Genes",
+    "message":"You successfully perform the upgrades.",
+    "planetEffects":[{"type":"Upgrade", "new":"T.O. Drop Pod v3"}],
+    "cost":{"genes":"20"},
     "message":"You successfully perform the upgrades."
 })
 addAbility("T.O. Drop Pod v3 Ability", {
     "name":"V4 Upgrade",
     "desc":"Upgrades Drop Pod to V4<br>Adds +2% All Production Population +36%<br>Planet must have at least 9 Harvest structures.<br>Costs 30 Evolution Genes",
-    "message":"",
+    "message":"You successfully perform the upgrades.",
     "planetEffects":[{"type":"Upgrade","new":"T.O. Drop Pod v4"}],
     "cost":{"genes":"30"},
-    "restriction":[{"type":"Existing Structures","tags":"Harvest","min":"9"}]
+    "restriction":[{"type":"Existing Structures","tags":["Harvest"],"min":"9"}]
+})
+addAbility("Supel Biomech Hangar", {
+    "name":"V2 Upgrade",
+    "desc":"Upgrades Hangar to V2<br>Adds +2 Mining +1% Influence<br>Planet must have at least 5 other Lepus Structures.<br>Costs 5500 Energy",
+    "message":"You successfully perform the upgrades.",
+    "planetEffects":[{"type":"Upgrade","new":"Supel Biomech Hangar v2"}],
+    "cost":{"energy":"5500"},
+    "restriction":[{"type":"Existing Structures","tags":["Lepus"],"min":"5"}]
+})
+addAbility("Supel Biomech Hangar v2", {
+    "name":"V3 Upgrade",
+    "desc":"Upgrades Hangar to V3<br>Adds +2 Mining +2 Artifact<br>Planet must have at least 7 other Lepus Structures.<br>Costs 9000 Energy",
+    "message":"You successfully perform the upgrades.",
+    "planetEffects":[{"type":"Upgrade","new":"Supel Biomech Hangar v3"}],
+    "cost":{"energy":"9000"},
+    "restriction":[{"type":"Existing Structures","tags":["Lepus"],"min":"7"}]
+})
+addAbility("Supel Biomech Hangar v3", {
+    "name":"V4 Upgrade",
+    "desc":"Upgrades Hangar to V4<br>Adds +1% Artifact<br>Planet must have at least 9 other Lepus Structures.<br>Costs 12000 Energy",
+    "message":"You successfully perform the upgrades.",
+    "planetEffects":[{"type":"Upgrade","new":"Supel Biomech Hangar v4"}],
+    "cost":{"energy":"9000"},
+    "restriction":[{"type":"Existing Structures","tags":["Lepus"],"min":"9"}]
+})
+addAbility("Bane Hex-Loom", {
+    "name":"V2 Upgrade",
+    "desc":"Upgrades Hex-Loom to V2<br>Adds +1 Mining +1 Research +2% Research<br>Planet must have at least 5 other distinct Bane Structures.<br>Costs 13 Hallows Bane Tricks and 2222 Energy",
+    "message":"You successfully perform the upgrades.",
+    "planetEffects":[{"type":"Upgrade","new":"Bane Hex-Loom v2"}],
+    "cost":{"energy":"2,222","artifacts":[{"name":"Hallows Bane Trick","count":"13"}]},
+    "restriction":[{"type":"Existing Structures","tags":["Bane"], "min":"5"}]
+})
+addAbility("Bane Hex-Loom v2", {
+    "name":"V3 Upgrade",
+    "desc":"Upgrades Hex-Loom to V3<br>Adds +1 Mining +1 Artifact +1 Research +333 Cloak +2% Research<br>Planet must have at least 7 other distinct Bane Structures.<br>Costs 33 Hallows Bane Tricks and 4444 Energy",
+    "message":"You successfully perform the upgrades.",
+    "planetEffects":[{"type":"Upgrade","new":"Bane Hex-Loom v3"}],
+    "cost":{"energy":"4,444","artifacts":[{"name":"Hallows Bane Trick","count":"33"}]},
+    "restriction":[{"type":"Existing Structures","tags":["Bane"], "min":"7"}]
+})
+addAbility("Bane Hex-Loom v3", {
+    "name":"V4 Upgrade",
+    "desc":"Upgrades Hex-Loom to V4<br>Adds +1 Mining +1 Artifact +1 Research +2% Research +1 hr Invade Timer<br>Planet must have at least 9 other distinct Bane Structures.<br>Costs 66 Hallows Bane Tricks and 6666 Energy",
+    "message":"You successfully perform the upgrades.",
+    "planetEffects":[{"type":"Upgrade","new":"Bane Hex-Loom v4"}],
+    "cost":{"energy":"6,666","artifacts":[{"name":"Hallows Bane Trick","count":"66"}]},
+    "restriction":[{"type":"Existing Structures","tags":["Bane"], "min":"9"}]
+})
+addAbility("Psyshade Arsenal", {
+    "name":"Phase 2 Upgrade",
+    "desc":"Upgrades Arsenal and Ability to Phase 2.<br>Adds +1 Mining/Artifact and +3k attack to the Tower.<br>Costs 8 Green Badges + 500 Energy and 1 Charge.",
+    "message":"You successfully perform the upgrades.",
+    "planetEffects":[{"type":"Upgrade","new":"Psyshade Arsenal II"}],
+    "cost":{"green":"8","energy":"500"}
+})
+addAbility("Psyshade Arsenal II", {
+    "name":"Phase 3 Upgrade",
+    "desc":"Upgrades Arsenal and Ability to Phase 3.<br>Adds +1 Mining/Artifact and +6000 attack to the Tower.<br>Costs 15 Green Badges + 1000 Energy and 1 Charge.",
+    "message":"You successfully perform the upgrades.",
+    "planetEffects":[{"type":"Upgrade","new":"Psyshade Arsenal III"}],
+    "cost":{"green":"15","energy":"1,000"}
+})
+addAbility("Thavix Geneworks", {
+    "name":"V2 Upgrade",
+    "desc":"Upgrades Geneworks to V2<br>Adds +2% Research production<br>Planet must have at least 2 other distinct structures that use or are built with Neutronium.<br>Costs 1100 Neutronium and 11 Evolution Genes.",
+    "planetEffects":[{"type":"Upgrade","new":"Thavix Geneworks v2"}],
+    "cost":{"genes":"11","neutronium":"1,100"},
+    "restrictions":[{"type":"Existing Structures","tags":["Neutronium"],"min":"2"}],
+    "message":"You successfully perform the upgrades."
+})
+addAbility("Thavix Geneworks v2", {
+    "name":"V3 Upgrade",
+    "desc":"Upgrades Geneworks to V3<br>Adds +1 Research +1 Artifact +250 Influence storage<br>Must have at least 3 other distinct structures that use / built with Neutronium.<br>Costs 2200 Neutronium and 18 Evolution Genes.",
+    "planetEffects":[{"type":"Upgrade","new":"Thavix Geneworks v3"}],
+    "cost":{"genes":"18","neutronium":"2,200"},
+    "restrictions":[{"type":"Existing Structures","tags":["Neutronium"],"min":"3"}],
+    "message":"You successfully perform the upgrades."
+})
+addAbility("Thavix Geneworks v3", {
+    "name":"V4 Upgrade",
+    "desc":"Upgrades Geneworks to V4<br>Adds +2% Artifact +150 Influence storage<br>Planet must have at least 4 other distinct structures that use or are built with Neutronium.<br>Costs 3800 Neutronium and 28 Evolution Genes.",
+    "planetEffects":[{"type":"Upgrade","new":"Thavix Geneworks v4"}],
+    "cost":{"genes":"28","neutronium":"3,800"},
+    "restrictions":[{"type":"Existing Structures","tags":["Neutronium"],"min":"3"}],
+    "message":"You successfully perform the upgrades."
+})
+addAbility("Bane Phage Sacrarium", {
+    "name":"V2 Upgrade",
+    "desc":"Upgrades Sacarium to V2<br>Adds +1 Artifact +2 Research<br>Costs 13 Evolution Genes. Planet must have 15+ other unique non-standard non-extractable structures that produce 2+ research",
+    "planetEffects":[{"type":"Upgrade","new":"Bane Phage Sacrarium v2"}],
+    "cost":{"genes":"13"},
+    "restrictions":[{"type":"Existing Planet Structures","stat":"rp","statMin":"2","min":"15","extractable":"False"}],
+    "message":"You successfully perform the upgrades."
+})
+addAbility("Bane Phage Sacrarium v2", {
+    "name":"V3 Upgrade",
+    "desc":"Upgrades to Sacarium to V3<br>Adds +2 Research +2% Research<br>Costs 18 Evolution Genes. Planet must have 25+ other unique non-standard non-extractable structures that produce 2+ research",
+    "planetEffects":[{"type":"Upgrade","new":"Bane Phage Sacrarium v3"}],
+    "cost":{"genes":"18"},
+    "restrictions":[{"type":"Existing Planet Structures","stat":"rp","statMin":"2","min":"25","extractable":"False"}],
+    "message":"You successfully perform the upgrades."
+})
+addAbility("Bane Phage Sacrarium v3", {
+    "name":"V4 Upgrade",
+    "desc":"Upgrades Sacarium to V3<br>Adds +2 Artifact +2% Research<br>Costs 26 Evolution Genes. Planet must have 35+ other unique non-standard non-extractable structures that produce 2+ research",
+    "planetEffects":[{"type":"Upgrade","new":"Bane Phage Sacrarium v3"}],
+    "cost":{"genes":"26"},
+    "restrictions":[{"type":"Existing Planet Structures","stat":"rp","statMin":"2","min":"35","extractable":"False"}],
+    "message":"You successfully perform the upgrades."
+})
+addAbility("Bane Phage Sacrarium v4", {
+    "name":"Phage Experiment",
+    "desc":"Creates a vile Phage experiment from the Sacarium. Costs 11 Evolution Genes",
+    "playerEffects":[{"type":"Grants","artifact":"Bane Phage Entity"}],
+    "cost":{"genes":"11","energy":"666"},
+    "message":"You acquire:<br>1 Dark Phage Entity(Artifact)"
+})
+addAbility("Dark Mega-Strider", {
+    "name":"V2 Upgrade",
+    "desc":"Upgrades Strider and Ability to Version 2.<br>Adds +1 Artifact +2 Mining and +22% Attack to the Strider.<br>Must be a Builder / Guard / or Raider to use.<br>Costs 900 Dark Badges and 1 Charge.",
+    "planetEffects":[{"type":"Upgrade","new":"Dark Mega-Strider v2"}],
+    "cost":{"dark":"900"},
+    "restrictions":[{"type":"Profession","professions":["Builder","Guard","Raider"]}],
+    "message":"You successfully perform the upgrades."
+})
+addAbility("Dark Mega-Strider v2", {
+    "name":"V3 Upgade",
+    "desc":"Upgrades Strider and Ability to Version 3.<br>Adds +1 Artifact +2 Mining and +22% Attack to the Strider.<br>Must be a Builder / Guard / or Raider to use.<br>Costs 2000 Dark Badges and 1 Charge.",
+    "planetEffects":[{"type":"Upgrade","new":"Dark Mega-Strider v3"}],
+    "cost":{"dark":"2,000"},
+    "restrictions":[{"type":"Profession","professions":["Builder","Guard","Raider"]}],
+    "message":"You successfully perform the upgrades."
+})
+addAbility("Dark Mega-Strider v3", {
+    "name":"V4 Upgade",
+    "desc":"Upgrades Strider and Ability to Version 4.<br>Adds +1 Artifact +2 Mining and +22% Attack to the Strider.<br>Must be a Builder / Guard / or Raider to use.<br>Costs 5000 Dark Badges and 1 Charge.",
+    "planetEffects":[{"type":"Upgrade","new":"Dark Mega-Strider v4"}],
+    "cost":{"dark":"5,000"},
+    "restrictions":[{"type":"Profession","professions":["Builder","Guard","Raider"]}],
+    "message":"You successfully perform the upgrades."
+})
+addAbility("Astrometrics Orrery", {
+    "name":"V2 Upgrade",
+    "desc":"Upgrades Orrery and Ability to Version 2.<br>Adds +1 Artifact +2 Research and +500 Research Storage.<br>Must have 1500+ planets scanned in your database.<br>Costs 1111 CTP and 1 Charge.",
+    "planetEffects":[{"type":"Upgrade","new":"Astrometrics Orrery v2"}],
+    "cost":{"ctp":"1,111"},
+    "restrictions":[{"type":"Planets Scanned","min":"1,500"}],
+    "message":"You successfully perform the upgrades."
+})
+addAbility("Astrometrics Orrery v2", {
+    "name":"V3 Upgrade",
+    "desc":"Upgrades Orrery and Ability to Version 3.<br>Adds +1 Artifact +2 Research and +600 Research Storage.<br>Must have 2200+ planets scanned in your database.<br>Costs 2222 CTP and 1 Charge.",
+    "planetEffects":[{"type":"Upgrade","new":"Astrometrics Orrery v3"}],
+    "cost":{"ctp":"2,222"},
+    "restrictions":[{"type":"Planets Scanned","min":"2,200"}],
+    "message":"You successfully perform the upgrades."
+})
+addAbility("Astrometrics Orrery v3", {
+    "name":"V4 Upgrade",
+    "desc":"Upgrades Orrery and Ability to Version 4.<br>Adds +1 Artifact +2 Research and +700 Research Storage.<br>Must have 2900+ planets scanned in your database.<br>Costs 3333 CTP and 1 Charge.",
+    "planetEffects":[{"type":"Upgrade","new":"Astrometrics Orrery v4"}],
+    "cost":{"ctp":"3,333"},
+    "restrictions":[{"type":"Planets Scanned","min":"2,900"}],
+    "message":"You successfully perform the upgrades."
+})
+addAbility("Astrometrics Orrery v4", {
+    "name":"V5 Upgrade",
+    "desc":"Upgrades Orrery and Ability to Version 5.<br>Adds +2 Artifact +2 Research and +800 Research Storage.<br>Must have 3500+ planets scanned in your database.<br>Costs 4444 CTP and 1 Charge.",
+    "planetEffects":[{"type":"Upgrade","new":"Astrometrics Orrery v5"}],
+    "cost":{"ctp":"4,444"},
+    "restrictions":[{"type":"Planets Scanned","min":"3,500"}],
+    "message":"You successfully perform the upgrades."
+})
+addAbility("Scruuge Hideaway", {
+    "name":"V2 Upgrade",
+    "desc":"Upgrades the Hideaway to v2. Adds +1 Artifact +1 Research +200 Cloak +1 hr Invade Timer. Planet must have 6+ distinct Scruuge structures. Costs 1225 Complex Tech Parts and 42% Energy",
+    "planetEffects":[{"type":"Upgrade","new":"Scruuge Hideaway v2"}],
+    "cost":{"ctp":"1225", "energy":"42%"},
+    "restrictions":[{"type":"Existing Structures","tags":["Scruuge"],"min":"6"}],
+    "message":"You successfully perform the upgrades."
+})
+addAbility("Scruuge Hideaway v2", {
+    "name":"V3 Upgrade",
+    "desc":"Upgrades the Hideaway to v3. Adds +2 Research +200 Cloak +1 hr Invade Timer. Planet must have 8+ distinct Scruuge structures. Costs 2450 Complex Tech Parts and 66% Energy",
+    "planetEffects":[{"type":"Upgrade","new":"Scruuge Hideaway v3"}],
+    "cost":{"ctp":"2450", "energy":"66%"},
+    "restrictions":[{"type":"Existing Structures","tags":["Scruuge"],"min":"8"}],
+    "message":"You successfully perform the upgrades."
+})
+addAbility("Scruuge Hideaway v3", {
+    "name":"V4 Upgrade",
+    "desc":"Upgrades the Hideaway to v4. Adds +1 Artifact +1 Research +200 Cloak +1hr Invade Timer +3% Artifact production. Planet must have 10+ distinct Scruuge structures. Costs 4900 Complex Tech Parts and 88% Energy",
+    "planetEffects":[{"type":"Upgrade","new":"Scruuge Hideaway v4"}],
+    "cost":{"ctp":"4900", "energy":"88%"},
+    "restrictions":[{"type":"Existing Structures","tags":["Scruuge"],"min":"10"}],
+    "message":"You successfully perform the upgrades."
+})
+addAbility("Bio-Symposium Lab", {
+    "name":"Bio-Symposium",
+    "desc":"Generates 1 Evolution Gene for each loyal Biologist in your legion up to a maximum of 22 per use. Costs 2200 influence",
+    "playerEffects":[{"type":"Grant Genes","min":"0", "max":"22","scaleFactor":{"type":"Loyal Legion Profession","professions":["Biologist"]}}],
+    "cost":{"influence":"2,200","energy":"2,200"},
+    "message":""
+})
+addAbility("Scruuge Vivisectory", {
+    "name":"Extract Genes",
+    "desc":"Generates 1 Evolution Gene for each other distinct Scruuge structure on the planet",
+    "playerEffects":[{"type":"Grant Genes","min":"0","max":"20","scaleFactor":{"type":"Existing Structures","tags":["Scruuge"]}}],
+    "cost":{"energy":"3,300"}
 })
     
 def generateNotesStr(notes: list[int] = []):

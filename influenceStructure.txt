@@ -206,6 +206,7 @@ Hornulox Symbiont (Average 2)
 Hornulox Symbiont (Average 3)
 Hornulox Symbiont (Average 4)
 Grand Electorum
+Eternal Electorum
 T.O. Drop Pod v3
 T.O. Drop Pod v4
 T.O. Pioneer Homestead
@@ -214,3 +215,13 @@ Vearon Promenade
 Vearon Treasury
 T.O. Landfall Beacon
 Bexx Resort
+Xenolith Shrine
+Verdant Terrance
+Psi-Resonance Lab
+Ferrocore Spire
+Scruuge Vivisectory
+Scruuge Rostrum
+Scruuge Sanctum of Greed
+Arcology Forum
+Verdant Terrace
+Scruuge Impound Yard

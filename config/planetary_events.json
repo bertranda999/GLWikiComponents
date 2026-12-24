@@ -678,5 +678,16 @@
         ],
         "desc": "[Planet] reports that a Time-Split Incursion has been detected on the surface. A new ability is available on the planet for 1 week.",
         "img": "effects/timesplit1.gif"
+    },
+    {
+        "name": "Entropic Dispatch Center",
+        "effects": [
+            {
+                "type": "Add Planet-Based Ability",
+                "abilityName": "Entropic Dispatch",
+                "duration": "1 week"
+            }
+        ],
+        "img": "effects/edispatch1.gif"
     }
 ]

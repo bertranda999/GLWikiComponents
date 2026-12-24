@@ -1666,7 +1666,50 @@
             "gl2-bahreen6.png"
         ],
         "ability": {
-            "name": "Luminate"
+            "name": "Luminous Sub-Frequency Lens",
+            "desc": "Transforms a Barren, Desert, Metallic,<br>Icy, Terra, or Toxic planet into a Luminous world,<br>enhancing its size by 1 and artifact, research, mining by 3 in the process. Requires 15 Prismodyne Energy to use.",
+            "restrictions": [
+                {
+                    "type": "Types",
+                    "types": [
+                        "Barren",
+                        "Desert",
+                        "Metallic",
+                        "Icy",
+                        "Terra",
+                        "Toxic"
+                    ]
+                }
+            ],
+            "target": "Your Planet",
+            "cost": {
+                "prisomdyne": "15"
+            },
+            "buttonText": "Use",
+            "cooldown": "40 hours",
+            "message": "The Planet glows with intense Prismodyne energy, and begins to change...",
+            "planetEffects": [
+                {
+                    "type": "Change Type",
+                    "newType": "Luminous"
+                },
+                {
+                    "type": "Increase Size",
+                    "value": "1"
+                },
+                {
+                    "type": "Increase Artifact Availability",
+                    "value": "3"
+                },
+                {
+                    "type": "Increase Mining Availability",
+                    "value": "3"
+                },
+                {
+                    "type": "Increase Research Availability",
+                    "value": "3"
+                }
+            ]
         },
         "lore": "The Bahreen have a special connection to Prismodne energy.",
         "oldImg": "bahreen.png",

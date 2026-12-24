@@ -190,5 +190,48 @@
                 "type": "Colonize"
             }
         ]
+    },
+    {
+        "name": "Foundations of Greed",
+        "img": "scrstructures1.jpg",
+        "desc": "Build 6 different kinds of Scruuge structures (via artifacts)",
+        "duration": "2 days",
+        "reward": "3",
+        "season": "Scruuge",
+        "triggers": [
+            {
+                "type": "Use Artifact",
+                "effect": "Construct Structure",
+                "tags": [
+                    "Scruuge"
+                ]
+            }
+        ]
+    },
+    {
+        "name": "Microlift Initiative",
+        "img": "lifter1.jpg",
+        "desc": "Use a GeoLifter on 7 different planet types that are Average or smaller",
+        "duration": "1 day",
+        "reward": "3",
+        "triggers": [
+            {
+                "type": "Use Artifact",
+                "artifact": "GeoLifter"
+            }
+        ]
+    },
+    {
+        "name": "The Naughty List",
+        "img": "naughtylist1.jpg",
+        "desc": "Raid ships of 5 different races, while you are under the effects of 'Gift to the Nice' and your target is under the effects of 'Gift to the Naughty'",
+        "duration": "3 days",
+        "reward": "4",
+        "season": "Scruuge",
+        "triggers": [
+            {
+                "type": "Raid Player"
+            }
+        ]
     }
 ]

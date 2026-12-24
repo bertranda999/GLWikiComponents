@@ -463,8 +463,10 @@ def generateMedalRow(medal, path="medals", includeBonus = True):
                     medalRow += "<td style=\"padding: 10; text-align: center; border: 1px solid gray;\">" + design['name'] + f"<br><img src=\"{imgPath}" + design['img'] + "\" width=\"100\"></img></td>"
         elif "flair" in medal:
             for flair in flairs:
-                if flair['name'] == medal['flair']:
+                if flair['name'] == medal['flair'] and 'preview' in flair:
                     medalRow += f"<td style=\"padding: 10; text-align: center; border: 1px solid gray;\">{medal['flair']}<br>{flair['preview']}</td>"
+                elif flair['name'] == medal['flair']:
+                    medalRow += f"<td style=\"padding: 10; text-align: center; border: 1px solid gray;\">{medal['flair']}<br><img src=\"assets/flairs/{medal['flair']}.png\"</td>"
         elif "ability" in medal:
             medalRow += f"<td style=\"padding: 10; text-align: center; border: 1px solid gray;\"><img style=\"height: 18; width: 18\" src=\"{imgPath}icons/special/ability.png\">Ability: {medal['ability']['name']}<br>{medal['ability']['desc']}</td>"
         else:
@@ -817,7 +819,7 @@ async def writeDesignFun():
     html += "<div id=\"name-frames-tab\" class=\"tab-page\" hidden data-tab=\"name-frames\"><table data-group=\"name-frame\"><tr>"
     html += "<td width=\"300\"><input type=\"radio\" id=\"name-frame-none\" name=\"name-frame\" checked><label for=\"None\">None<br></label></td>"
 
-    for flair in flairs:
+    for flair in [flair for flair in flairs if  'preview' in flair]:
         if count == 8:
             html += "</tr><tr>"
             count = 0
@@ -830,7 +832,7 @@ async def writeDesignFun():
     html += "<div id=\"ship-effects-tab\" class=\"tab-page\" hidden data-tab=\"ship-effects\"><table data-group=\"ship-effect\"><tr>"
     html += "<td width=\"300\"><input type=\"radio\" id=\"Ship_Effect_None\" name=\"ship-effect\" checked><label for=\"None\">None<br></label></td>"
 
-    for flair in flairs:
+    for flair in [flair for flair in flairs if  'preview' in flair]:
         if count == 8:
             html += "</tr><tr>"
             count = 0
@@ -842,7 +844,7 @@ async def writeDesignFun():
     html += "<div id=\"name-effects-tab\" class=\"tab-page\" hidden data-tab=\"name-effects\"><table data-group=\"name-effect\"><tr>"
     html += "<td width=\"300\"><input type=\"radio\" id=\"Name_Effect_None\" name=\"name-effect\" checked><label for=\"None\">None<br></label></td>"
 
-    for flair in flairs:
+    for flair in [flair for flair in flairs if  'preview' in flair]:
         if count == 8:
             html += "</tr><tr>"
             count = 0
@@ -1216,7 +1218,7 @@ async def writeBuildOrder():
                     if 'conditions' in effect:
                         match = False
                         for condition in effect['conditions']:
-                            if condition['type'] == "Size" and ('max' in condition and condition['max'] == size['name']) or ('size' in condition and condition['size'] == size['name']):
+                            if condition['type'] == "Size" and ('max' in condition and condition['max'] in [size['name'], size['shortName']]) or ('size' in condition and condition['size'] in [size['name'], size['shortName']]):
                                 html += f"<p><a href=\"./artifacts/{normalizeName(artifact['name'])}.html\"><b>{artifact['name']}</b></a>: {artifact['desc'].replace('<br>', ' ') if 'desc' in artifact else '(Missing Description)' }<br></p>"
                                 match = True
                                 break
@@ -1224,7 +1226,7 @@ async def writeBuildOrder():
                             break
             if 'restrictions' in artifact:
                 for restriction in artifact['restrictions']:
-                    if restriction['type'] == "Size" and ('max' in restriction and restriction['max'] == size['name']) or ('size' in restriction and restriction['size'] == size['name']):
+                    if restriction['type'] == "Size" and ('max' in restriction and restriction['max'] in [size['name'], size['shortName']]) or ('size' in restriction and restriction['size'] in [size['name'], size['shortName']]):
                         html += f"<p><a href=\"./artifacts/{normalizeName(artifact['name'])}.html\"><b>{artifact['name']}</b></a>: {artifact['desc'].replace('<br>', ' ') if 'desc' in artifact else '(Missing Description)' }<br></p>"
                         break
 
@@ -1253,7 +1255,10 @@ async def writeGiveaways():
         html += f"<td style=\"border: 1px solid gray;width: 200\">{giveaway['date']}</td>"
         html += f"<td style=\"border: 1px solid gray;width: 200\">{giveaway['name']}</td>"
         html += f"<td style=\"border: 1px solid gray\">{giveaway['desc']}</td>"
-        html += f"<td style=\"border: 1px solid gray;width: 200\"><a href=\"./artifacts/{normalizeName(giveaway['reward'])}.html\">{giveaway['reward']}</a></td>"
+        html += f"<td style=\"border: 1px solid gray;width: 200\">"
+        for reward in giveaway['reward']['artifacts']:
+            html += f"<a href=\"./artifacts/{normalizeName(reward['artifact'])}.html\">{reward['artifact']}</a> ({reward['count'] if 'count' in reward else '1'})<br>"
+        html += "</td>"
         html += "</tr>"
     html += "</table>"
 

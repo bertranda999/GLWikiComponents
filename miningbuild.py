@@ -51,6 +51,7 @@ skip = [
     "Monolith of Miracles",
     "Lepus Drone",
     "Chuhn Trading Hub",
+    "Vearon Treasury",
 ]
 
 artifacts = []
@@ -122,7 +123,7 @@ while size0.__len__() > 0:
         size0.remove(remove)
 
 totalSpace = 0
-while totalSpace < 94:
+while totalSpace < 90:
     max = 0
     maxStruct = volcInfStructs[0]
     for struct in volcInfStructs:

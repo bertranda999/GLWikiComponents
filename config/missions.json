@@ -422,5 +422,109 @@
             }
         ],
         "completionText": "You have established negotiations with the Exarch..."
+    },
+    {
+        "name": "The Rift Project",
+        "desc": "The unique spacial vortexes created during our previous projects could possibly be applied to other planetary systems as well. With enough focused spacial field energy, its signature can be completely isolated in a private rift of space.",
+        "cost": {
+            "energy": "100",
+            "artifacts": [
+                {
+                    "name": "Quasi-Spacial Expander",
+                    "count": "1"
+                }
+            ]
+        },
+        "roundReward": {
+            "xp": "250"
+        },
+        "completionReward": {
+            "artifact": "Subspace Fissuron"
+        },
+        "icon": "riftproject.jpg",
+        "perRoundMessages": [
+            {
+                "type": "Guaranteed",
+                "result": "Progress",
+                "message": "You prepare to create a Subspace Fissuron..."
+            }
+        ],
+        "completionText": "You have completed the Subspace Fissuron."
+    },
+    {
+        "name": "The Heist of Norian",
+        "icon": "norianheist1.jpg",
+        "charImage": "missions/frames/alt/scruuge2.png",
+        "desc": "I am Ficeth... an... Emissary... for the Scruuge. Sent by the Ziiz clan to speak with you personally. We come with an offer: Help us with a particularly difficult conquest, and we will provide you with a share of the spoils.",
+        "dialogue": [
+            {
+                "char": "After all.... You are not quite so... innocent. We've seen your dossier.",
+                "player": "Quite the nerve to come here in this way."
+            },
+            {
+                "char": "We have no interest in friendship. We seek a deal that benefits us both.",
+                "player": "What makes you think we would form any agreements with the Scruuge?"
+            },
+            {
+                "char": "Your propensity for greed is just as obvious as our own. If I was mistaken... then I will be on my way...",
+                "player": "At least let us hear the details before you depart..."
+            },
+            {
+                "char": "There is an exclusive base near the Core. Near Vearon. We hear it contains quite a hoard for the upcoming seasonal games.",
+                "player": "You are talking about Norian Central."
+            },
+            {
+                "char": "Yes. We know you have sway with the Empyreal Core...",
+                "player": "We do... though their trust worth far more than what you may have to offer."
+            },
+            {
+                "char": "Our technology... our gifts... are more than worth the effort. You would know. You've been intercepting our fleets for cycles.",
+                "player": "And we'll continue resisting any piracy within our borders."
+            },
+            {
+                "char": "Norian, and all of Vearon for that matter, is full of its own kind of wealthy swindlers. Your ships won't be involved. We just need access...",
+                "player": "What kind of access?"
+            },
+            {
+                "char": "Several VIP credentials. We can handle the rest... quietly.",
+                "player": "I don't trust that the Scruuge can do anything quietly."
+            },
+            {
+                "char": "I will leave it to you to decide. Don't keep us waiting too long. You're not the only one with the access we are looking for."
+            }
+        ],
+        "completionReward": {
+            "artifact": "Gift of the Emissary"
+        },
+        "roundReward": {
+            "xp": "1,800"
+        },
+        "perRoundMessages": [
+            {
+                "type": "Guaranteed",
+                "message": "You continue to assist with providing credentials...",
+                "result": "Progress"
+            },
+            {
+                "type": "Chance",
+                "message": "You receive a Scruuge Storm-Crate (artifact)",
+                "result": "Reward",
+                "rewards": {
+                    "artifacts": [
+                        {
+                            "name": "Scruuge Storm-Crate"
+                        }
+                    ]
+                }
+            }
+        ],
+        "cost": {
+            "energy": "2,200",
+            "ctp": "220",
+            "Influence": "550"
+        },
+        "rounds": "33",
+        "completions": "42",
+        "completionText": "You receive a Gift of the Emissary (artifact)"
     }
 ]

@@ -1,3 +1,4 @@
+Scruuge Impound Yard: 100000
 Vaash Sentry Drone: 100000
 Chuhn ExoGalactic Relay: 100000
 Elios Orbital Promenade: 100000
@@ -71,6 +72,7 @@ Throne of the Revered - Mark 3: 31.0
 Supel ChromaVault 3.0: 26.464912280701753
 Supel ChromaVault 2.0: 23.736842105263158
 Supel ChromaVault: 21.00877192982456
+Scruuge Hoarding Vault XVI: 20.666666666666668
 Scruuge Hoarding Vault XV: 19.289473684210527
 Scruuge Hoarding Vault XIV: 18.412280701754383
 Scruuge Hoarding Vault XIII: 17.035087719298247
@@ -106,6 +108,7 @@ Spectral Conclave: 9.0
 Scruuge Hoarding Vault V: 8.517543859649123
 Cognizant Omniforge: 8.5
 T.O. TerraFounder - Upgraded: 8.5
+Scruuge Hideaway v4: 8.5
 Perpetual HyperTurbine IV: 8.0
 Scruuge Hoarding Vault IV: 7.640350877192983
 Scruuge Hoarding Vault IV: 7.640350877192983
@@ -117,6 +120,7 @@ T.O. TerraFounder: 7.5
 Court of Eternity: 7.5
 Corrupted Portal III: 7.157894736842105
 Vault of Terra (Doubled): 7.017543859649122
+Scruuge Keystone VIII: 7.0
 Auric Lepus Drone 16.0: 7.0
 Portal of Legacies: 7.0
 Scruuge Hoarding Vault III: 6.763157894736842
@@ -177,6 +181,17 @@ Forum of Realms: 5.0
 Bane Phage Sacrarium v4: 5.0
 T.O. Drop Pod v4: 5.0
 Sarkonis Blightpod: 5.0
+Lost Ossuary (VT): 5.0
+Lost Ossuary (T): 5.0
+Lost Ossuary (VS): 5.0
+Lost Ossuary (S): 5.0
+Lost Ossuary (A): 5.0
+Lost Ossuary (L): 5.0
+Lost Ossuary (VL): 5.0
+Lost Ossuary (M): 5.0
+Lost Ossuary (VM): 5.0
+Lost Ossuary (C): 5.0
+Lost Ossuary (MC): 5.0
 Spire of Mercantile Dominion: 4.75
 Glimmerhold, Spectral Castle: 4.587719298245614
 Goridian Cellar v3: 4.533333333333333
@@ -185,6 +200,7 @@ Custodian's Villa: 4.5
 Micro-Raix Cyclotron (3): 4.5
 Bio-Luminous Orb: 4.5
 Lepus Clone-Program Tank: 4.5
+Krambix's Strongroom: 4.052631578947368
 Litheor Deep-Phase Sanctuary: 4.0
 Bahreen Duodecix (3): 4.0
 Shrine of B'elna: 4.0
@@ -293,6 +309,9 @@ Bane Phage Sacrarium v3: 3.0
 Jeweled Labyrinth: 3.0
 Velamen Reactor v2: 3.0
 Velamen Reactor v3: 3.0
+Xenolith Shrine: 3.0
+Scruuge Hideaway v2: 3.0
+Scruuge Hideaway v3: 3.0
 Nova-Stasis Unit: 2.949122807017544
 Goridian Cellar v2: 2.7526315789473683
 Font of Vitalis: 2.6666666666666665
@@ -307,6 +326,9 @@ Monolith of Miracles v2: 2.5
 Crownspire, Spectral Palace: 2.5
 Shardveil, Spectral Citadel: 2.5
 Chuhn Zenith Exchange: 2.5
+Verdant Terrance: 2.5
+Verdant Terrace: 2.5
+Scruuge Sanctum of Greed: 2.3333333333333335
 Sirocco Sandspire: 2.25
 Exo-Rift Membrane: 2.0
 Processing Mega-Core: 2.0
@@ -400,6 +422,7 @@ Psyshade Arsenal II: 2.0
 Scruuge Keystone II: 2.0
 Scruuge Keystone III: 2.0
 Adumbrate Station (Doubled): 2.0
+Adumbrate Atehnaeum: 2.0
 Uldri Prism Haven: 2.0
 Aeon Relay Tower: 2.0
 Aeon Processor Core: 2.0
@@ -469,6 +492,9 @@ Velamen Reactor: 2.0
 Hornulox Symbiont (Average 3): 2.0
 T.O. Drop Pod v2: 2.0
 T.O. Drop Pod v3: 2.0
+Scruuge Hideaway: 2.0
+Scruuge Vivisectory: 2.0
+Adumbrate Athenaeum: 2.0
 Goridian Cellar: 1.9736842105263157
 Propaganda Plex v3: 1.8333333333333333
 Scruuge Frost Tribunal: 1.763157894736842
@@ -505,6 +531,7 @@ SubVoid Darkdrone B: 1.5
 SubVoid Darkdrone E: 1.5
 Spire of Edenic Dominion: 1.5
 Spire of Civicordium Dominion: 1.5
+Ferrocore Spire: 1.5
 Farselle Psi-Drone: 1.3508771929824561
 Vygos AquaSeeker: 1.3333333333333333
 Morphogenic Shift-Gate: 1.3333333333333333
@@ -696,9 +723,33 @@ House of Law: 1.0
 Vaash Drone Tower: 1.0
 Vaash Drone Tower (Upgraded): 1.0
 Hornulox Symbiont (Average 1): 1.0
+Eternal Electorum: 1.0
 T.O. Drop Pod: 1.0
 Blight Siphon: 1.0
 T.O. Frontier Redoubt: 1.0
+Magma Siphon (VT): 1.0
+Magma Siphon (T): 1.0
+Magma Siphon (VS): 1.0
+Magma Siphon (S): 1.0
+Magma Siphon (A): 1.0
+Magma Siphon (L): 1.0
+Magma Siphon (VL): 1.0
+Magma Siphon (M): 1.0
+Magma Siphon (VM): 1.0
+Magma Siphon (C): 1.0
+Magma Siphon (MC): 1.0
+Aerostat Observatory (VT): 1.0
+Aerostat Observatory (T): 1.0
+Aerostat Observatory (VS): 1.0
+Aerostat Observatory (S): 1.0
+Aerostat Observatory (A): 1.0
+Aerostat Observatory (L): 1.0
+Aerostat Observatory (VL): 1.0
+Aerostat Observatory (M): 1.0
+Aerostat Observatory (VM): 1.0
+Aerostat Observatory (C): 1.0
+Aerostat Observatory (MC): 1.0
+Arcology Forum: 1.0
 Proto-Matter Synthesizer: 0.8421052631578947
 Bane Nether-Seal (2): 0.75
 Hyperforge Fabricator: 0.6666666666666666

@@ -158,6 +158,16 @@
                 "rarity": "Common",
                 "shortName": "Prospector",
                 "seasonal": "Elios"
+            },
+            {
+                "name": "Aid Commissioner",
+                "img": "aliens/vtaltherian3.png",
+                "race": "Taltherian",
+                "desc": "A Taltherian commissioner distributing council relief to worlds cut off by the Scruuge.",
+                "reward": "Gift of Abundance",
+                "rarity": "Common",
+                "shortName": "Aid",
+                "seasonal": "Scruuge"
             }
         ]
     },
@@ -256,6 +266,16 @@
                 "rarity": "Uncommon",
                 "seasonal": "Chuhn",
                 "shortName": "Broker"
+            },
+            {
+                "name": "Signal Advocate",
+                "desc": "A Zolazin advocate repurposing captured Scruuge broadcast halls for council use.",
+                "img": "aliens/vzolazin2.png",
+                "race": "Zolazin",
+                "reward": "Scruuge Rostrum",
+                "rarity": "Uncommon",
+                "shortName": "Advocate",
+                "seasonal": "Scruuge"
             }
         ]
     },

@@ -10014,5 +10014,210 @@
                 ]
             }
         ]
+    },
+    {
+        "name": "The Keystone Zenith",
+        "desc": "Use a Scruuge Keystone VIII Upgrade on 3 different planet types that produce Influence",
+        "medalPoints": "18",
+        "img": "scruugek10.jpg",
+        "artifact": "Spire of Scruuge Dominion",
+        "triggers": [
+            {
+                "type": "Use Artifact",
+                "artifact": "Scruuge Keystone VIII Upgrade"
+            }
+        ]
+    },
+    {
+        "name": "Net Gains",
+        "desc": "Complete 'Tractor Net' 10 or more times on Hard difficulty.",
+        "medalPoints": "12",
+        "img": "scruugen14.jpg",
+        "artifact": "Gift of the Helix",
+        "count": "3",
+        "triggers": [
+            {
+                "type": "Mini-Game",
+                "minigame": "Tractor Net"
+            }
+        ]
+    },
+    {
+        "name": "Scruuge Peerless Favorite Things",
+        "desc": "Use a Scruuge Bastion Apex-Rampart Upgrade on a base OR a Scruuge Hoardcharged Hypernode Upgrade on your ship",
+        "medalPoints": "10",
+        "img": "scruugen11.jpg",
+        "artifact": "Gift of the Spirit",
+        "triggers": [
+            {
+                "type": "Use Artifact",
+                "artifacts": [
+                    "Scruuge Bastion Apex-Rampart Upgrade",
+                    "Scruuge Hoardcharged Hypernode Upgrade"
+                ]
+            }
+        ],
+        "requiresGP": "Yes"
+    },
+    {
+        "name": "Trawling for Trouble",
+        "desc": "Capture 5 Scruuge Picket ships with your 'Tractor Net'",
+        "medalPoints": "12",
+        "img": "scruugen13.jpg",
+        "artifact": "Gift of the Helix",
+        "count": "2",
+        "triggers": [
+            {
+                "type": "Mini-Game",
+                "minigame": "Tractor Net"
+            }
+        ]
+    },
+    {
+        "name": "Appraiser's Guild Agreements",
+        "desc": "Place a Scruuge Hoarding Vault XVI on 5 different planet types",
+        "medalPoints": "14",
+        "img": "scruugen12.jpg",
+        "artifact": "Cryobound Mandate",
+        "triggers": [
+            {
+                "type": "Use Artifact",
+                "artifact": "Scruuge Hoarding Vault XVI"
+            }
+        ],
+        "requiresGP": "Yes"
+    },
+    {
+        "name": "Confiscation Prestige",
+        "desc": "Build a 'Scruuge Impound Yard' on planets of 4 different sizes",
+        "medalPoints": "14",
+        "img": "scruugen15.jpg",
+        "artifact": "Miser's Gift-Bunker",
+        "triggers": [
+            {
+                "type": "Use Artifact",
+                "artifact": "Scruuge Impound Yard"
+            }
+        ],
+        "requiresGP": "Yes"
+    },
+    {
+        "name": "Persons of Interest",
+        "desc": "Use 2 Scruuge Blacklist Ledgers on your ship",
+        "medalPoints": "11",
+        "img": "scrmledger1.jpg",
+        "artifact": "Cryobound Mandate",
+        "triggers": [
+            {
+                "type": "Use Artifact",
+                "artifact": "Scruuge Blacklist Ledger"
+            }
+        ],
+        "requiresGP": "Yes"
+    },
+    {
+        "name": "Frozen Assets",
+        "desc": "Receive a reward from Krambix, Scruuge Collector 3 times, while you have 'Gift to the Nice' on your ship.",
+        "medalPoints": "13",
+        "img": "scruugen19.jpg",
+        "flair": "Frozen",
+        "triggers": [
+            {
+                "type": "Disable NPC",
+                "npc": "Krambix, Scruuge Collector"
+            },
+            {
+                "type": "Use Artifact",
+                "artifact": "Gift to the Nice"
+            }
+        ]
+    },
+    {
+        "name": "Returns Department",
+        "desc": "During the Scruuge event, scrap 8 different artifacts for Complex Tech Parts, that have 'Gift' or 'Scruuge' in their names",
+        "medalPoints": "12",
+        "img": "scruugen18.jpg",
+        "artifact": "Scruuge MegaStorm-Crate",
+        "triggers": [
+            {
+                "type": "Scrap",
+                "filters": [
+                    "Scruuge",
+                    "Gift"
+                ],
+                "scrapType": "ctp"
+            }
+        ]
+    },
+    {
+        "name": "Hoarder's Luck",
+        "desc": "Spin the Galaxy Wheel 7+ times during the Scruuge event",
+        "medalPoints": "12",
+        "img": "scruugen20.jpg",
+        "artifact": "Scruuge Hideaway",
+        "triggers": [
+            {
+                "type": "Spin Wheel"
+            }
+        ],
+        "requiresGP": "Yes"
+    },
+    {
+        "name": "Defector's Standing",
+        "desc": "Use a Thraccti Systems Upgrade XIII to upgrade your Thraccti, Scruuge Defector.",
+        "medalPoints": "12",
+        "img": "thracloyal3.jpg",
+        "artifact": "Gift of the Spirit",
+        "triggers": [
+            {
+                "type": "Use Artifact",
+                "artifact": "Thraccti Systems Upgrade XIII"
+            }
+        ],
+        "requiresGP": "Yes"
+    },
+    {
+        "name": "Coveted Eminence",
+        "desc": "Contribute at least 2000 Influence within the 'Scruuge Perimeter' Zone",
+        "medalPoints": "11",
+        "img": "scruugen16.jpg",
+        "artifact": "Scruuge MegaStorm-Crate",
+        "triggers": [
+            {
+                "type": "Influence Zone",
+                "zone": "Scruuge Perimeter"
+            }
+        ]
+    },
+    {
+        "name": "Grand Larceny",
+        "desc": "During the Scruuge Event, successfully raid the bases of 10 different legions, while you have 'Gift to the Naughty' on your ship.",
+        "medalPoints": "13",
+        "img": "scruugen17.jpg",
+        "artifact": "Gift of the Helix",
+        "count": "3",
+        "triggers": [
+            {
+                "type": "Raid Base"
+            },
+            {
+                "type": "Use Artifact",
+                "artifact": "Gift to the Naughty"
+            }
+        ]
+    },
+    {
+        "name": "The Scenic Route",
+        "desc": "Use Vehruhn's 'Planetary Tour' ability on 20 different planet types",
+        "medalPoints": "20",
+        "img": "grandtour1.jpg",
+        "artifact": "Court of Eternity",
+        "count": "3",
+        "triggers": [
+            {
+                "type": "Use Module Ability",
+                "module": "Vehruhn, Cursed Seeker"
+            }
+        ]
     }
 ]
